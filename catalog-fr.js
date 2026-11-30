@@ -22,17 +22,74 @@ window.gonsinFrenchCatalog = {
     },
     {
       "category": "projects",
-      "id": "fr-media-2026-11-20-reunion-gouvernementale-au-burundi-solutions-integrees",
+      "id": "fr-media-2026-11-27-gonsin-soutient-le-dialogue-national-sur-le-climat-et-la",
       "title": "Case Studies",
       "label": "Project archive",
       "image": {
-        "src": "fr-burundi-reunion.webp",
-        "alt": "Réunion gouvernementale au Burundi",
-        "focus": "upper"
+        "src": "fr-kyrgyzstan-2026-11-27.webp",
+        "alt": "GONSIN soutient le dialogue national sur le climat et la biodiversité au Kirghizistan"
       }
     }
   ],
   "items": [
+    {
+      "id": "fr-media-2026-11-27-gonsin-soutient-le-dialogue-national-sur-le-climat-et-la",
+      "date": "2026-11-27",
+      "category": "projects",
+      "type": "Project case",
+      "title": "GONSIN soutient le dialogue national sur le climat et la biodiversité au Kirghizistan",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/1GXvqVEjB-1DoGbssUveaD11ayad6C4Vd?usp=sharing",
+        "facebook": "https://www.facebook.com/share/p/1EzT4E1GJ2/",
+        "youtube": "https://youtube.com/post/Ugkx1hhllsXM-AwJL-J9c5qLMa1bgehkBvrs?si=8__DTmJZqgETFoNi",
+        "pinterest": "https://pin.it/9lJwJhSDI",
+        "instagram": "https://www.instagram.com/p/DgPYJT-QXmg/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      }
+    },
+    {
+      "id": "fr-media-2026-11-26-joyeuse-fete-de-thanksgiving-de-la-part-de-gonsin",
+      "date": "2026-11-26",
+      "category": "pictures",
+      "type": "Image",
+      "title": "🍂 Joyeuse fête de Thanksgiving de la part de GONSIN !",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/19QXrhqSG4iv0IiZhADz1gAWuAT0mez_D?usp=sharing",
+        "facebook": "https://www.facebook.com/GonsinConferenceFR/posts/pfbid0HFbbW8kYwjBdbXu5BNDfo7BBEQAMQ2Uk5YRQsYKvyFaZm1rsBRMDy97vLCn8fM7Tl",
+        "youtube": "https://youtube.com/post/Ugkx3tmabrMEvtTMl8grIHGi3x9Y1v3SkSme?si=KruLJg_jFzH6TLId",
+        "pinterest": "https://pin.it/10VLZ7MoN",
+        "instagram": "https://www.instagram.com/p/DgMpLLVhUXm/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      }
+    },
+    {
+      "id": "fr-media-2026-11-25-gonsin-accompagne-les-reunions-multilingues-a-distance",
+      "date": "2026-11-25",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN accompagne les réunions multilingues à distance",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/1oJAoqq6t5i-m-YporRFl4nEoS5i0ilBS?usp=sharing",
+        "facebook": "https://www.facebook.com/reel/3153171485025213/",
+        "youtube": "https://youtube.com/shorts/VqNBxVsoG_Y?si=l8Ys5GoDzZ2pMFmk",
+        "pinterest": "https://pin.it/4y9atYPUP",
+        "instagram": "https://www.instagram.com/reel/DgJ8ZtOIt3i/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      },
+      "youtubeThumbnail": "VqNBxVsoG_Y"
+    },
+    {
+      "id": "fr-media-2026-11-24-des-voix-connectees-dans-tous-les-secteurs-gonsin",
+      "date": "2026-11-24",
+      "category": "videos",
+      "type": "Video",
+      "title": "🎙️ Des voix connectées dans tous les secteurs | GONSIN",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/1N_NZf4Vnxg1Uqn84CCJiC1B4ZoIXtPv_?usp=sharing",
+        "facebook": "https://www.facebook.com/share/r/1A6dNS3gsg/",
+        "youtube": "https://youtube.com/shorts/29pXGMxMD9U?si=c7T9mWQ_PUEAtjOC",
+        "pinterest": "https://pin.it/2JkZsoIrC",
+        "instagram": "https://www.instagram.com/reel/DgHqwaNi4U7/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      },
+      "youtubeThumbnail": "29pXGMxMD9U"
+    },
     {
       "id": "fr-media-2026-11-23-comment-choisir-le-bon-terminal-dinterpretation",
       "date": "2026-11-23",

@@ -7,12 +7,12 @@ window.gonsinCatalog = {
     },
     {
       "category": "newsletters",
-      "id": "media-2026-11-20-apec-2026-in-focus-how-multilateral-meetings-keep",
+      "id": "media-2026-11-27-gonsin-wireless-simultaneous-interpretation-integration",
       "title": "Newsletter",
       "label": "Conference solution",
       "image": {
-        "src": "featured-newsletter.jpg",
-        "alt": "APEC 2026 in Focus: How Multilateral Meetings Keep Everyone in the Conversation"
+        "src": "en-newsletter-2026-11-27.webp",
+        "alt": "GONSIN Wireless Simultaneous Interpretation Integration Solution for Large Complex Venues"
       }
     },
     {
@@ -27,6 +27,75 @@ window.gonsinCatalog = {
     }
   ],
   "items": [
+    {
+      "id": "media-2026-11-27-gonsin-wireless-simultaneous-interpretation-integration",
+      "date": "2026-11-27",
+      "category": "newsletters",
+      "type": "Newsletter",
+      "title": "GONSIN Wireless Simultaneous Interpretation Integration Solution for Large Complex Venues",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1O1CB7wADKdKFJkjxueh4U5eGTy4y7L9O&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531966139330088961/",
+        "facebook": "https://www.facebook.com/2003Gonsin/posts/pfbid028thkP4q3YwyBacQzoFXYt938vuaSey4vMyZ1t1J9fJsrMkNhtJwHds2JrqNxTDNol",
+        "canva": "https://www.canva.com/design/DAHb-0I2tQM/t7DgcOAdSoFzGvIG4zDq8A/edit"
+      }
+    },
+    {
+      "id": "article-2026-11-27-gonsin-wireless-simultaneous-interpretation-integration",
+      "date": "2026-11-27",
+      "title": "GONSIN Wireless Simultaneous Interpretation Integration Solution for Large Complex Venues",
+      "category": "articles",
+      "type": "Article",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1nl8tHZQB7lQY7fRO65iEAFvf7bJrY7i7&usp=drive_copy",
+        "canva": "https://www.canva.com/design/DAHb-0I2tQM/t7DgcOAdSoFzGvIG4zDq8A/edit"
+      }
+    },
+    {
+      "id": "media-2026-11-25-gonsin-wireless-simultaneous-interpretation-medical",
+      "date": "2026-11-25",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN Wireless Simultaneous Interpretation | Medical Symposium",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1scfQn892eRqKBZgXVW8QY5u0r006rUC7&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531281830990282752/",
+        "facebook": "https://www.facebook.com/reel/2124609058178388/",
+        "youtube": "https://www.youtube.com/shorts/9jOUfSnz6mg",
+        "canva": "https://www.canva.com/design/DAHb_bHUFMA/CKfZGXm15rz3ZNjKLIO3-Q/edit"
+      },
+      "model": "FS Wireless Simultaneous Interpretation System"
+    },
+    {
+      "id": "media-2026-11-24-professional-wireless-conference-solutions-for-premium",
+      "date": "2026-11-24",
+      "category": "videos",
+      "type": "Video",
+      "title": "Professional Wireless Conference Solutions for Premium Hotel Events GONSIN",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1BP9icIPueiCgm-wh3sCrBZQT6nu40-Hc&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530913580603580417/",
+        "facebook": "https://www.facebook.com/reel/2227215061228710/",
+        "youtube": "https://www.youtube.com/shorts/I7Tchrf5Ta0",
+        "canva": "https://www.canva.com/design/DAHbz3UZDSQ/AAeVMHiJMC_0RFjv0dcgGQ/edit"
+      },
+      "model": "10000E Series Wireless Conference System"
+    },
+    {
+      "id": "media-2026-11-23-gonsin-supports-multilingual-communication-at-the-syria",
+      "date": "2026-11-23",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN Supports Multilingual Communication at the Syria Partnership Coordination Forum",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1OssV_xw6eBfdjLWADqPOXhgKdtke2ITb&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530564041581268992/",
+        "facebook": "https://www.facebook.com/reel/1487055716720490/",
+        "youtube": "https://www.youtube.com/shorts/1CW-m06h6GY",
+        "canva": "https://www.canva.com/design/DAHbye_KLYE/lYY99c_Tp9LiPQx79mS-rg/edit"
+      },
+      "model": "FS Wireless Simultaneous Interpretation System"
+    },
     {
       "id": "media-2026-11-20-apec-2026-in-focus-how-multilateral-meetings-keep",
       "date": "2026-11-20",

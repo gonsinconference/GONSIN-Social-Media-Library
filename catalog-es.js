@@ -11,12 +11,12 @@ window.gonsinSpanishCatalog = {
     },
     {
       "category": "newsletters",
-      "id": "es-media-2026-11-13-interpretacion-simultanea-de-gonsin-multiples-opciones",
+      "id": "es-media-2026-11-27-sistema-integrado-de-interpretacion-simultanea",
       "title": "Newsletter",
       "label": "Conference solution",
       "image": {
-        "src": "es-interpretacion-simultanea.webp",
-        "alt": "Interpretación simultánea de GONSIN",
+        "src": "es-newsletter-2026-11-27.webp",
+        "alt": "Sistema integrado de interpretación simultánea inalámbrica de GONSIN para grandes recintos y espacios complejos",
         "focus": "upper"
       }
     },
@@ -32,6 +32,85 @@ window.gonsinSpanishCatalog = {
     }
   ],
   "items": [
+    {
+      "id": "es-media-2026-11-27-sistema-integrado-de-interpretacion-simultanea",
+      "date": "2026-11-27",
+      "category": "newsletters",
+      "type": "Newsletter",
+      "title": "Sistema integrado de interpretación simultánea inalámbrica de GONSIN para grandes recintos y espacios complejos",
+      "links": {
+        "drive": "https://drive.google.com/file/d/1DtdOhw36WXud7uWIwhrptMVwPeBes207/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/share/p/1Fyye7A7nU/",
+        "x": "https://x.com/gonsin219588/status/2126219957486993707?a=rhlLPcViXso6f-X-ozI&s=20",
+        "pinterest": "https://pin.it/5orxqJN43",
+        "instagram": "https://www.instagram.com/p/DgPKhB_o4fS/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      }
+    },
+    {
+      "id": "es-media-2026-11-26-interpretacion-simultanea-inalambrica-de-gonsin",
+      "date": "2026-11-26",
+      "category": "videos",
+      "type": "Video",
+      "title": "Interpretación simultánea inalámbrica de GONSIN",
+      "links": {
+        "drive": "https://drive.google.com/file/d/1dFhxriNXjC6Mls7HVHRqQOmSg4xh-bHp/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/share/r/1FYareh1oP/",
+        "youtube": "https://youtube.com/shorts/VnuO2M0_wJg",
+        "x": "https://x.com/gonsin219588/status/2125864313688830346?a=EI2Ph3V2M8I2r0LPaj0&s=20",
+        "pinterest": "https://pin.it/6fSMUefuz",
+        "instagram": "https://www.instagram.com/reel/DgMn6IrMBlt/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        "tiktok": "https://www.tiktok.com/@gonsinconference_es/video/7712388935892143391?is_from_webapp=1&sender_device=pc&web_id=7662256172448204309"
+      },
+      "youtubeThumbnail": "VnuO2M0_wJg"
+    },
+    {
+      "id": "es-media-2026-11-26-feliz-dia-de-accion-de-gracias-de-parte-de-gonsin",
+      "date": "2026-11-26",
+      "category": "updates",
+      "type": "Seasonal",
+      "title": "¡Feliz Día de Acción de Gracias de parte de GONSIN!",
+      "links": {
+        "facebook": "https://www.facebook.com/share/p/1KxdPgd7q2/",
+        "youtube": "https://youtube.com/post/UgkxrAa_kvek3N2qrMNwULFWDOw8Vyz5A_z8?si=dnuYr6j6VWp2ygMB",
+        "x": "https://x.com/gonsin219588/status/2125786440718233614?a=nr3XueQZ6cWtrd0EJi0&s=20",
+        "pinterest": "https://pin.it/NYpcKBEkf",
+        "instagram": "https://www.instagram.com/p/DgMD1Tok-nS/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        "tiktok": "https://www.tiktok.com/@gonsinconference_es/photo/7712311229078867230?is_from_webapp=1&sender_device=pc&web_id=7662256172448204309"
+      }
+    },
+    {
+      "id": "es-media-2026-11-25-sistemas-profesionales-de-conferencias-para-reuniones",
+      "date": "2026-11-25",
+      "category": "videos",
+      "type": "Video",
+      "title": "Sistemas profesionales de conferencias para reuniones hoteleras modernas",
+      "links": {
+        "drive": "https://drive.google.com/file/d/1_M-FVikHCNs1stUcr43TuPQnURjqDJRU/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/share/r/1AEWLy8JwX/",
+        "youtube": "https://youtube.com/shorts/VDQo3OrAhvI",
+        "x": "https://x.com/gonsin219588/status/2125483582563258497?s=20",
+        "pinterest": "https://pin.it/2Dh2q0eDx",
+        "instagram": "https://www.instagram.com/reel/DgJ7Nu3hCdZ/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        "tiktok": "https://www.tiktok.com/@gonsinconference_es/video/7711999056855256351?is_from_webapp=1&sender_device=pc&web_id=7662256172448204309"
+      },
+      "youtubeThumbnail": "VDQo3OrAhvI"
+    },
+    {
+      "id": "es-media-2026-11-24-facilitando-la-comunicacion-en-grandes-foros",
+      "date": "2026-11-24",
+      "category": "videos",
+      "type": "Video",
+      "title": "Facilitando la comunicación en grandes foros internacionales",
+      "links": {
+        "drive": "https://drive.google.com/file/d/1OaOFlYrDYZVh1bf76fQSas6DILPmeuAD/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/share/r/1FaaFCDHNn/",
+        "youtube": "https://youtube.com/shorts/8pvBJbeD6zY",
+        "x": "https://x.com/gonsin219588/status/2125107977594281984?a=Qi4QASmETNvSGLyf3wY&s=20",
+        "instagram": "https://www.instagram.com/reel/DgHQZf4BnJZ/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        "tiktok": "https://www.tiktok.com/@gonsinconference_es/video/7711614048189566238?is_from_webapp=1&sender_device=pc&web_id=7662256172448204309"
+      },
+      "youtubeThumbnail": "8pvBJbeD6zY"
+    },
     {
       "id": "es-media-2026-11-20-gonsin-facilita-el-dialogo-multilingue-en-el-dialogo",
       "date": "2026-11-20",

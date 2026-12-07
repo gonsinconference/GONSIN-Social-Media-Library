@@ -11,12 +11,12 @@ window.gonsinFrenchCatalog = {
     },
     {
       "category": "newsletters",
-      "id": "fr-media-2026-11-19-gonsin-interpretation-simultanee-plusieurs-options-de",
+      "id": "fr-media-2026-12-03-apec-2026-comment-faire-participer-chacun-au-dialogue",
       "title": "Newsletter",
       "label": "Conference solution",
       "image": {
-        "src": "fr-interpretation-simultanee.webp",
-        "alt": "Interprétation simultanée de GONSIN",
+        "src": "fr-apec-newsletter-2026-12-03.webp",
+        "alt": "🌍 APEC 2026 : comment faire participer chacun au dialogue multilatéral ?",
         "focus": "upper"
       }
     },
@@ -32,6 +32,79 @@ window.gonsinFrenchCatalog = {
     }
   ],
   "items": [
+    {
+      "id": "fr-media-2026-12-03-apec-2026-comment-faire-participer-chacun-au-dialogue",
+      "date": "2026-12-03",
+      "category": "newsletters",
+      "type": "Newsletter",
+      "title": "🌍 APEC 2026 : comment faire participer chacun au dialogue multilatéral ?",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/1peN4hBXL1D06DIkat3EBaSxPeCIgRVhP?usp=sharing",
+        "facebook": "https://www.facebook.com/share/p/1CpDfj8hTr/",
+        "youtube": "https://youtube.com/post/UgkxRCO3raqqho9VLyQDvjAPqqKfp4ifCZae?si=PwEx9xDBRb0DXcxR",
+        "pinterest": "https://pin.it/7gwb6pVk4",
+        "instagram": "https://www.instagram.com/p/DghZ6GfhDM-/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      }
+    },
+    {
+      "id": "fr-media-2026-12-03-gonsin-solutions-zero-papier-et-ia-pour-des-reunions",
+      "date": "2026-12-03",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN | Solutions « zéro papier » et IA pour des réunions professionnelles haut de gamme",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/17voC5YmBhUsi9q1tWoGoCFWzOtT1AXzB?usp=sharing",
+        "facebook": "https://www.facebook.com/share/r/181rLuYUvt/",
+        "youtube": "https://youtube.com/shorts/3E_yh7AnuRM?si=uW5638pMEgIzyQf4",
+        "pinterest": "https://pin.it/NAJaF4eG0",
+        "instagram": "https://www.instagram.com/reel/DgepsrXxuy-/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      },
+      "youtubeThumbnail": "3E_yh7AnuRM"
+    },
+    {
+      "id": "fr-media-2026-12-02-solution-integree-d-interpretation-simultanee-sans-fil",
+      "date": "2026-12-02",
+      "category": "newsletters",
+      "type": "Newsletter",
+      "title": "🌐 Solution intégrée d'interprétation simultanée sans fil GONSIN pour grands espaces complexes",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/1TjxAW_4Qdeu-lsMlR38_Kqyu3YXudLku?usp=sharing",
+        "facebook": "https://www.facebook.com/share/p/1A1buPuDr2/",
+        "youtube": "https://youtube.com/post/UgkxgeaJLtgMu7NIGtE5HDwgnz3ZHINmH0Jx?si=7zZL_Y2cDSLcVusn",
+        "pinterest": "https://pin.it/3pBzjl8Gb",
+        "instagram": "https://www.instagram.com/p/DgcE0tzF1Cn/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA=="
+      }
+    },
+    {
+      "id": "fr-media-2026-12-01-interpretation-simultanee-sans-fil-gonsin-symposium",
+      "date": "2026-12-01",
+      "category": "videos",
+      "type": "Video",
+      "title": "Interprétation simultanée sans fil GONSIN | Symposium médical",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/1tKmgKmNRP1jiG086E-KorZZXesNPi6Vq?usp=sharing",
+        "facebook": "https://www.facebook.com/share/r/1EDGhFK1w8/",
+        "youtube": "https://youtube.com/shorts/OIrkTG6jBDQ?si=TDpqBak6VE7-gIqC",
+        "pinterest": "https://pin.it/4B9eGOBMo",
+        "instagram": "https://www.instagram.com/reel/DgZsecxQLyb/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      },
+      "youtubeThumbnail": "OIrkTG6jBDQ"
+    },
+    {
+      "id": "fr-media-2026-11-30-solutions-de-conference-sans-fil-professionnelles-pour",
+      "date": "2026-11-30",
+      "category": "videos",
+      "type": "Video",
+      "title": "🏨 Solutions de conférence sans fil professionnelles pour les événements hôteliers haut de gamme | GONSIN",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/1JBEdUg641y0-nrsW-FZMPSxV806eG3Bg?usp=sharing",
+        "facebook": "https://www.facebook.com/share/r/1A8dfiYfXZ/",
+        "pinterest": "https://pin.it/73KGnl2ek",
+        "instagram": "https://www.instagram.com/reel/DgXCGzGBc0-/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        "youtube": "https://www.youtube.com/shorts/vQOBYrPFruw"
+      },
+      "youtubeThumbnail": "vQOBYrPFruw"
+    },
     {
       "id": "fr-media-2026-11-27-gonsin-soutient-le-dialogue-national-sur-le-climat-et-la",
       "date": "2026-11-27",

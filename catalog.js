@@ -28,6 +28,81 @@ window.gonsinCatalog = {
   ],
   "items": [
     {
+      "id": "media-2026-12-04-gonsin-smart-link-conference-management-with-paperless",
+      "date": "2026-12-04",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN Smart Link Conference Management with Paperless Conferencing ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1ZnYXh93cizQlgdbZr5xOlJH795hbl2bd&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7534553707271860225",
+        "facebook": "https://www.facebook.com/reel/1931248311584069/",
+        "youtube": "https://www.youtube.com/shorts/SHkP2FpMRfk",
+        "canva": "https://www.canva.com/design/DAHdAd_snIY/21QluOIknJeooafqvAqXcw/edit"
+      },
+      "model": "Smart Link Conference Management Platform"
+    },
+    {
+      "id": "media-2026-12-03-modernizing-judicial-meeting-spaces-with-gonsin",
+      "date": "2026-12-03",
+      "category": "videos",
+      "type": "Video",
+      "title": "Modernizing Judicial Meeting Spaces with GONSIN Paperless Solutions",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1m12JB7_pYkQqfClj0Kb0IL0SFakXsHE_&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7534179162157199360",
+        "facebook": "https://www.facebook.com/reel/1463605451938653/",
+        "youtube": "https://www.youtube.com/shorts/clvaDj_tk0w",
+        "canva": "https://www.canva.com/design/DAHcqMcQyiw/Kj2kOienWtFJ1uAzsAcBVw/edit"
+      },
+      "model": "Paperless Conference System"
+    },
+    {
+      "id": "media-2026-12-02-gonsin-desktop-paperless-conference-system-for",
+      "date": "2026-12-02",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN Desktop Paperless Conference System for Government Meeting Halls | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1oWGy88yS0CVtyX_8mJ_KryZbEUuLnx-c&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7533828248955318273",
+        "facebook": "https://www.facebook.com/reel/1473971334156691/",
+        "youtube": "https://www.youtube.com/shorts/WBcX-QZTnhk",
+        "canva": "https://www.canva.com/design/DAHcoQN9axs/rNZC-tqgrpk-95m7tPmeCw/edit"
+      },
+      "model": "Desktop Paperless Conference System"
+    },
+    {
+      "id": "media-2026-12-01-how-can-large-outdoor-venues-enable-flexible-wireless",
+      "date": "2026-12-01",
+      "category": "videos",
+      "type": "Video",
+      "title": "How Can Large Outdoor Venues Enable Flexible Wireless Interpretation?",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1qLfrm2KMa-NDn2C7tvksnj6ex42zJKyd&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7533468039355248640",
+        "facebook": "https://www.facebook.com/reel/1625102909363772/",
+        "youtube": "https://www.youtube.com/shorts/olVMHmG5hhE",
+        "canva": "https://www.canva.com/design/DAHcifaza90/_pXR3Gv8-WazKEasap_R4Q/edit"
+      },
+      "model": "Wireless Simultaneous Interpretation Integration Solution for Large Complex Venues"
+    },
+    {
+      "id": "media-2026-11-30-gonsin-paperless-ai-for-premium-business-meetings",
+      "date": "2026-11-30",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN | Paperless + AI for Premium Business Meetings",
+      "links": {
+        "drive": "https://drive.google.com/open?id=13M8Lj37FlNeNZPe4RsLJ4D3N2vumt4BM&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7533097344364486656",
+        "facebook": "https://www.facebook.com/reel/1709427091194621/",
+        "youtube": "https://www.youtube.com/shorts/RjFRkGDH5jg",
+        "canva": "https://www.canva.com/design/DAHcYHtryUQ/Wdi2Iz0A0tuvWvpUOfoRdA/edit"
+      },
+      "model": "Touch Control LCD Lifting Paperless Terminal"
+    },
+    {
       "id": "media-2026-11-27-gonsin-wireless-simultaneous-interpretation-integration",
       "date": "2026-11-27",
       "category": "newsletters",
@@ -37,7 +112,8 @@ window.gonsinCatalog = {
         "drive": "https://drive.google.com/open?id=1O1CB7wADKdKFJkjxueh4U5eGTy4y7L9O&usp=drive_copy",
         "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531966139330088961/",
         "facebook": "https://www.facebook.com/2003Gonsin/posts/pfbid028thkP4q3YwyBacQzoFXYt938vuaSey4vMyZ1t1J9fJsrMkNhtJwHds2JrqNxTDNol",
-        "canva": "https://www.canva.com/design/DAHb-0I2tQM/t7DgcOAdSoFzGvIG4zDq8A/edit"
+        "canva": "https://www.canva.com/design/DAHb-0I2tQM/t7DgcOAdSoFzGvIG4zDq8A/edit",
+        "website": "https://www.gonsin.com/gonsin-for-large-complex-venues--wireless-simultaneous-interpretation-integration-solution.html"
       }
     },
     {
@@ -48,7 +124,8 @@ window.gonsinCatalog = {
       "type": "Article",
       "links": {
         "drive": "https://drive.google.com/open?id=1nl8tHZQB7lQY7fRO65iEAFvf7bJrY7i7&usp=drive_copy",
-        "canva": "https://www.canva.com/design/DAHb-0I2tQM/t7DgcOAdSoFzGvIG4zDq8A/edit"
+        "canva": "https://www.canva.com/design/DAHb-0I2tQM/t7DgcOAdSoFzGvIG4zDq8A/edit",
+        "website": "https://www.gonsin.com/gonsin-for-large-complex-venues--wireless-simultaneous-interpretation-integration-solution.html"
       }
     },
     {
@@ -106,7 +183,8 @@ window.gonsinCatalog = {
         "drive": "https://drive.google.com/open?id=1bs47pKiOinAHvFffR8A1SBwFhiZ8SaXM&usp=drive_copy",
         "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7529468207666036736/",
         "facebook": "https://www.facebook.com/2003Gonsin/posts/pfbid0uK5Sz1qq7MdjGZVTT8LjPCUnhK8KsKxnC5VrBLQHzATejdCdgULvmtnZ41nNrsLVl",
-        "canva": "https://www.canva.com/design/DAHbV2uVDpY/WRYQz4ukzq_r4JzCHuZIcw/edit"
+        "canva": "https://www.canva.com/design/DAHbV2uVDpY/WRYQz4ukzq_r4JzCHuZIcw/edit",
+        "website": "https://www.gonsin.com/apec-2026-in-focus-how-multilateral-meetings-keep-everyone-in-the-conversation.html"
       }
     },
     {
@@ -117,7 +195,8 @@ window.gonsinCatalog = {
       "type": "Article",
       "links": {
         "drive": "https://drive.google.com/open?id=1easodLBAcnAFVo8ban-AKMw9m3RQ4lQ3&usp=drive_copy",
-        "canva": "https://www.canva.com/design/DAHbV2uVDpY/WRYQz4ukzq_r4JzCHuZIcw/edit"
+        "canva": "https://www.canva.com/design/DAHbV2uVDpY/WRYQz4ukzq_r4JzCHuZIcw/edit",
+        "website": "https://www.gonsin.com/apec-2026-in-focus-how-multilateral-meetings-keep-everyone-in-the-conversation.html"
       }
     },
     {

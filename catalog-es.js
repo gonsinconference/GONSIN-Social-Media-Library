@@ -33,6 +33,74 @@ window.gonsinSpanishCatalog = {
   ],
   "items": [
     {
+      "id": "es-media-2026-12-04-modernizacion-de-los-espacios-de-reunion-judicial-con",
+      "date": "2026-12-04",
+      "category": "videos",
+      "type": "Video",
+      "title": "Modernización de los espacios de reunión judicial con las soluciones de conferencias sin papel de GONSIN",
+      "links": {
+        "drive": "https://drive.google.com/file/d/1J8UMsAY5hadJ2jJbcZQ5wwSGd8MvrNAd/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/share/r/1EMkdGoVHq/",
+        "youtube": "https://youtube.com/shorts/VMuv-p_8-wk?feature=share",
+        "x": "https://x.com/gonsin219588/status/2128682002677473606?a=sf_0NykL6puuiKBIWNY&s=20",
+        "pinterest": "https://pin.it/3qUcTCA0o",
+        "instagram": "https://www.instagram.com/reel/DggqJfZy3Ao/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        "tiktok": "https://www.tiktok.com/@gonsinconference_es/video/7715275641330978061?is_from_webapp=1&sender_device=pc&web_id=7662256172448204309"
+      },
+      "youtubeThumbnail": "VMuv-p_8-wk"
+    },
+    {
+      "id": "es-media-2026-12-03-sistema-de-conferencias-sin-papel-de-sobremesa-de-gonsin",
+      "date": "2026-12-03",
+      "category": "videos",
+      "type": "Video",
+      "title": "Sistema de conferencias sin papel de sobremesa de GONSIN para salas de reuniones gubernamentales",
+      "links": {
+        "drive": "https://drive.google.com/file/d/1OcTQUGaPtyqluySUUajNeNBAWjJvnsbg/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/reel/1484937410460293/",
+        "youtube": "https://youtube.com/shorts/d02TxsGVWOM",
+        "x": "https://x.com/gonsin219588/status/2128361836836016282?a=NZW4xk8VBpU7F-WWEe8&s=20",
+        "pinterest": "https://pin.it/4h3pv9SuK",
+        "instagram": "https://www.instagram.com/reel/DgeMqAbtnBZ/?utm_source=ig_web_copy_link",
+        "tiktok": "https://www.tiktok.com/@gonsinconference_es/video/7714946702393855263?is_from_webapp=1&sender_device=pc&web_id=7662256172448204309"
+      },
+      "youtubeThumbnail": "d02TxsGVWOM"
+    },
+    {
+      "id": "es-media-2026-12-02-como-pueden-los-grandes-recintos-al-aire-libre-ofrecer",
+      "date": "2026-12-02",
+      "category": "videos",
+      "type": "Video",
+      "title": "¿Cómo pueden los grandes recintos al aire libre ofrecer una interpretación inalámbrica flexible?",
+      "links": {
+        "drive": "https://drive.google.com/file/d/1l5Qm5EQIO_XAhnxAZ6xsTaLR0-n0JQRc/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/share/r/1JM4RWWQpr/",
+        "youtube": "https://youtube.com/shorts/tlvTR6SLEBA",
+        "x": "https://x.com/gonsin219588/status/2128007236383625466?a=gjWuD8NkKfoduNsFYxE&s=20",
+        "pinterest": "https://pin.it/7uKO8QaCp",
+        "instagram": "https://www.instagram.com/reel/Dgb177vpdYp/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        "tiktok": "https://www.tiktok.com/@gonsinconference_es/video/7714581227906419999?is_from_webapp=1&sender_device=pc&web_id=7662256172448204309"
+      },
+      "youtubeThumbnail": "tlvTR6SLEBA"
+    },
+    {
+      "id": "es-media-2026-12-01-reuniones-empresariales-de-alto-nivel-con-tecnologia-sin",
+      "date": "2026-12-01",
+      "category": "videos",
+      "type": "Video",
+      "title": "Reuniones empresariales de alto nivel con tecnología sin papel e IA",
+      "links": {
+        "drive": "https://drive.google.com/file/d/1woWDIfZQMqn84dHDKoLD6vthjdYIW5Li/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/share/r/18rvALYZfZ/",
+        "youtube": "https://youtube.com/shorts/hIq-0En-zco",
+        "x": "https://x.com/gonsin219588/status/2127593047886303264?a=y_DQIa6GJi9-stI4OvI&s=20",
+        "pinterest": "https://pin.it/1FpWjK7Jj",
+        "instagram": "https://www.instagram.com/reel/DgY6sJdh-tP/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        "tiktok": "https://www.tiktok.com/@gonsinconference_es/video/7714159158420901151?is_from_webapp=1&sender_device=pc&web_id=7662256172448204309"
+      },
+      "youtubeThumbnail": "hIq-0En-zco"
+    },
+    {
       "id": "es-media-2026-11-27-sistema-integrado-de-interpretacion-simultanea",
       "date": "2026-11-27",
       "category": "newsletters",

@@ -6,12 +6,29 @@
     spanishTitle: ["Social media in Spanish | GONSIN", "Redes sociales en español | GONSIN"],
     frenchTitle: ["Social media in French | GONSIN", "Redes sociales en francés | GONSIN"],
     guideTitle: ["User Guide | GONSIN Social Media Library", "Guía de uso | Biblioteca de redes sociales de GONSIN"],
+    ipTitle: ["IP Creator Hub | GONSIN", "IP Creator Hub | GONSIN"],
     skip: ["Skip to the library", "Saltar a la biblioteca"],
     brand: ["Media Library", "Biblioteca de medios"],
     home: ["Library", "Biblioteca"],
     nav: ["Main navigation", "Navegación principal"],
     highlightsNav: ["Highlights", "Destacados"],
-    libraryNav: ["Browse library", "Explorar biblioteca"],
+    officialLibrary: ["Official Library", "Biblioteca oficial"],
+    officialLibraryIntro: ["Posts from GONSIN’s brand channels", "Publicaciones de los canales oficiales de GONSIN"],
+    ipMenuIntro: ["Posts from personal accounts", "Publicaciones de cuentas personales"],
+    ipEyebrow: ["Personal accounts", "Cuentas personales"],
+    ipIntro: ["Personal perspectives on conference technology, projects and events.",
+      "Perspectivas personales sobre tecnología para conferencias, proyectos y eventos."],
+    ipProfiles: ["Social profiles", "Perfiles sociales"],
+    ipProfile: [name => name + " profile (new tab)", name => "Perfil de " + name + " (nueva pestaña)"],
+    ipFeatured: ["Featured post", "Publicación destacada"],
+    ipBrowse: ["Browse IP posts", "Explorar publicaciones"],
+    ipSearch: ["Search post titles", "Buscar títulos de publicaciones"],
+    ipAllPosts: ["All posts", "Todas las publicaciones"],
+    ipDate: ["Date", "Fecha"],
+    ipAllDates: ["All dates", "Todas las fechas"],
+    ipAllPlatforms: ["All platforms", "Todas las redes"],
+    ipShare: ["Share page", "Compartir página"],
+    ipCopied: ["IP Creator Hub link copied.", "Enlace a IP Creator Hub copiado."],
     guideNav: ["User guide", "Guía de uso"],
     guideHeading: ["How to use the library", "Cómo usar la biblioteca"],
     guideIntro: ["Find official GONSIN resources, share links and download a customized Excel list.",
@@ -26,6 +43,8 @@
     guideStepShare: ["Open and share", "Abrir y compartir"],
     guideLanguageDirect: ["Open Spanish social media or French social media from the library header to browse posts in that language.",
       "En el encabezado de la biblioteca, selecciona Redes en español o Redes en francés para ver publicaciones en ese idioma."],
+    guideIpEntry: ["Open IP Creator Hub from the Library menu to browse posts from personal accounts.",
+      "Abre IP Creator Hub en el menú Biblioteca para ver publicaciones de cuentas personales."],
     guideLanguageMenu: ["The language menu changes the interface and this guide. When a library page offers to open a language section, you can go there or keep browsing.",
       "El menú de idioma cambia la interfaz y esta guía. Cuando aparezca una invitación en la biblioteca, podrás entrar a la sección correspondiente o seguir explorando."],
     guideLanguageBack: ["In a language section, use the left-arrow button at the top to return to the English library.",
@@ -60,6 +79,8 @@
       "Opciones de descarga de Excel con fechas, tipos de recursos, tipos de enlaces y botones de descarga"],
     spanishNav: ["Spanish social media", "Redes en español"],
     frenchNav: ["French social media", "Redes en francés"],
+    spanishShort: ["Spanish", "Español"],
+    frenchShort: ["French", "Francés"],
     englishNav: ["Back to English library", "Volver a la biblioteca en inglés"],
     share: ["Share library", "Compartir"],
     language: ["Language: English", "Idioma: Español"],
@@ -187,12 +208,28 @@
     spanishTitle: "Réseaux sociaux en espagnol | GONSIN",
     frenchTitle: "Réseaux sociaux en français | GONSIN",
     guideTitle: "Guide d’utilisation | Médiathèque GONSIN",
+    ipTitle: "IP Creator Hub | GONSIN",
     skip: "Aller à la médiathèque",
     brand: "Médiathèque",
     home: "Médiathèque",
     nav: "Navigation principale",
     highlightsNav: "À la une",
-    libraryNav: "Explorer",
+    officialLibrary: "Médiathèque officielle",
+    officialLibraryIntro: "Publications des comptes officiels de GONSIN",
+    ipMenuIntro: "Publications de comptes personnels",
+    ipEyebrow: "Comptes personnels",
+    ipIntro: "Regards personnels sur les technologies de conférence, les projets et les événements.",
+    ipProfiles: "Profils sociaux",
+    ipProfile: name => "Profil " + name + " (nouvel onglet)",
+    ipFeatured: "Publication à la une",
+    ipBrowse: "Parcourir les publications",
+    ipSearch: "Rechercher dans les titres",
+    ipAllPosts: "Toutes les publications",
+    ipDate: "Date",
+    ipAllDates: "Toutes les dates",
+    ipAllPlatforms: "Tous les réseaux",
+    ipShare: "Partager la page",
+    ipCopied: "Lien vers IP Creator Hub copié.",
     guideNav: "Guide d’utilisation",
     guideHeading: "Utiliser la médiathèque",
     guideIntro: "Trouvez les ressources officielles de GONSIN, partagez des liens et téléchargez une liste Excel personnalisée.",
@@ -205,6 +242,7 @@
     guideStepSearch: "Trouver des ressources",
     guideStepShare: "Ouvrir et partager",
     guideLanguageDirect: "Dans l’en-tête de la médiathèque, sélectionnez Réseaux en espagnol ou Réseaux en français pour consulter les publications dans cette langue.",
+    guideIpEntry: "Ouvrez IP Creator Hub dans le menu Médiathèque pour consulter les publications de comptes personnels.",
     guideLanguageMenu: "Le menu des langues traduit l’interface et ce guide. Si la médiathèque vous propose d’ouvrir la rubrique correspondante, vous pouvez la rejoindre ou poursuivre votre navigation.",
     guideLanguageBack: "Dans une rubrique par langue, utilisez le bouton avec la flèche vers la gauche pour revenir à la médiathèque en anglais.",
     guideLanguageAlt: "Accès aux rubriques en espagnol et en français et menu des langues ouvert",
@@ -223,6 +261,8 @@
     guideExcelAlt: "Options Excel avec dates, types de ressources, types de liens et boutons de téléchargement",
     spanishNav: "Réseaux en espagnol",
     frenchNav: "Réseaux en français",
+    spanishShort: "Espagnol",
+    frenchShort: "Français",
     englishNav: "Retour à la version anglaise",
     share: "Partager",
     language: "Langue : français",
@@ -348,15 +388,19 @@
     english: { contentLanguage: "en", title: "homeTitle", catalog: window.gonsinCatalog, sheetName: "Social Media" },
     spanish: { contentLanguage: "es", title: "spanishTitle", catalog: window.gonsinSpanishCatalog, sheetName: "Spanish Social Media" },
     french: { contentLanguage: "fr", title: "frenchTitle", catalog: window.gonsinFrenchCatalog, sheetName: "French Social Media" },
+    ip: { contentLanguage: "en", title: "ipTitle", catalog: window.gonsinIpCatalog, sheetName: "IP Creator Hub" },
   };
   const translatedSections = { es: "spanish", fr: "french" };
   const locationUrl = new URL(window.location.href);
   const requestedSection = locationUrl.searchParams.get("section");
   const section = Object.hasOwn(sections, requestedSection) ? requestedSection : "english";
+  const isIpHub = section === "ip";
+  const isLanguageSection = Object.values(translatedSections).includes(section);
   const isGuide = locationUrl.searchParams.get("page") === "guide";
   const requestedLanguage = locationUrl.searchParams.get("lang");
   let language = Object.hasOwn(translatedSections, requestedLanguage) ? requestedLanguage : "en";
   const menu = document.querySelector("#language-menu");
+  const libraryMenu = document.querySelector("#library-menu");
   const summary = menu.querySelector("summary");
   const dialog = document.querySelector("#language-dialog");
   const invitationLink = document.querySelector("#language-invitation-link");
@@ -380,7 +424,7 @@
   }
 
   window.gonsinView = {
-    section, isGuide, ...sections[section], t, url,
+    section, isGuide, isIpHub, ...sections[section], t, url,
     platformNames: {
       linkedin: "LinkedIn", facebook: "Facebook", youtube: "YouTube", drive: "Google Drive",
       canva: "Canva", website: "GONSIN.com", x: "X", pinterest: "Pinterest", instagram: "Instagram", tiktok: "TikTok",
@@ -408,11 +452,16 @@
       if (destination === "guide") {
         link.href = url({ page: "guide" });
         if (isGuide) link.setAttribute("aria-current", "page");
+      } else if (destination === "library" && isIpHub) {
+        link.href = url({ section: "english", page: "", hash: "library" });
       } else if (["library", "highlights", "guide-back"].includes(destination)) {
-        const hash = destination === "guide-back" ? "library" : destination;
+        const hash = destination === "guide-back" ? "library"
+          : destination === "highlights" && isIpHub ? "ip-feature" : destination;
         link.href = isGuide ? url({ page: "", hash }) : "#" + hash;
       } else {
-        link.href = url({ section: destination === "home" ? "english" : destination, page: "", lang: destination === "english" ? "en" : language });
+        const target = destination === "home" || destination === "official-home" ? "english" : destination;
+        link.href = url({ section: target, page: "", lang: destination === "english" ? "en" : language });
+        if (destination === "ip" && isIpHub && !isGuide) link.setAttribute("aria-current", "page");
       }
     }
     if (isGuide) {
@@ -425,7 +474,7 @@
   }
 
   function shouldInvite() {
-    return !isGuide && Object.hasOwn(translatedSections, language) && translatedSections[language] !== section;
+    return !isGuide && !isIpHub && Object.hasOwn(translatedSections, language) && translatedSections[language] !== section;
   }
 
   function showInvitation() {
@@ -453,14 +502,22 @@
   }
 
   for (const button of languageButtons) button.addEventListener("click", () => selectLanguage(button.dataset.language));
+  const disclosures = [menu, libraryMenu];
   document.addEventListener("click", event => {
-    if (!menu.contains(event.target)) menu.open = false;
+    for (const details of disclosures) {
+      if (!details.contains(event.target)) details.open = false;
+    }
   });
-  menu.addEventListener("keydown", event => {
-    if (event.key !== "Escape" || !menu.open) return;
-    event.preventDefault();
-    menu.open = false;
-    summary.focus();
+  for (const details of disclosures) {
+    details.addEventListener("keydown", event => {
+      if (event.key !== "Escape" || !details.open) return;
+      event.preventDefault();
+      details.open = false;
+      details.querySelector("summary").focus();
+    });
+  }
+  libraryMenu.addEventListener("click", event => {
+    if (event.target.closest("a")) libraryMenu.open = false;
   });
   dialog.addEventListener("click", event => {
     if (event.target === dialog) dialog.close();
@@ -468,20 +525,32 @@
 
   document.querySelector("#library-page").hidden = isGuide;
   document.querySelector("#guide").hidden = !isGuide;
+  document.documentElement.dataset.librarySection = section;
   if (isGuide) {
     const skipLink = document.querySelector(".skip-link");
     skipLink.href = "#guide";
     skipLink.dataset.i18n = "guideSkip";
     document.querySelector(".header-share .share-label").dataset.i18n = "guideShare";
+  } else if (isIpHub) {
+    document.querySelector(".header-share .share-label").dataset.i18n = "ipShare";
+    document.querySelector("#library-title").dataset.i18n = "ipBrowse";
+    document.querySelector("#library-description").hidden = true;
+    document.querySelector('label[for="search"]').dataset.i18n = "ipSearch";
+    document.querySelector("#search").dataset.i18nPlaceholder = "ipSearch";
+    document.querySelector('label:has(#year) .sr-only').dataset.i18n = "ipDate";
+    document.querySelector("#year option").dataset.i18n = "ipAllDates";
+    document.querySelector("#platform option").dataset.i18n = "ipAllPlatforms";
+    document.querySelector('[data-category="all"]').dataset.i18n = "ipAllPosts";
   }
   for (const element of document.querySelectorAll("[data-home-only]")) element.hidden = section !== "english";
-  for (const element of document.querySelectorAll("[data-section-only]")) element.hidden = section === "english";
-  for (const languageSection of Object.values(translatedSections)) {
-    for (const element of document.querySelectorAll("[data-" + languageSection + "-only]")) {
-      element.hidden = section !== languageSection;
+  for (const element of document.querySelectorAll("[data-primary-header]")) element.hidden = isLanguageSection;
+  for (const element of document.querySelectorAll("[data-section-only]")) element.hidden = !isLanguageSection;
+  for (const librarySection of [...Object.values(translatedSections), "ip"]) {
+    for (const element of document.querySelectorAll("[data-" + librarySection + "-only]")) {
+      element.hidden = section !== librarySection;
     }
   }
-  if (section !== "english") {
+  if (isLanguageSection) {
     const attribute = "data-" + section + "-href";
     for (const link of document.querySelectorAll(".footer-social a")) {
       const destination = link.getAttribute(attribute);

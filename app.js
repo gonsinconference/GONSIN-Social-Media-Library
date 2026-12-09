@@ -1,7 +1,7 @@
 "use strict";
 
 const view = window.gonsinView;
-const { t, catalog } = view;
+const { t, catalog, isIpHub } = view;
 const isMainLibrary = view.section === "english";
 const isLocalFile = window.location.protocol === "file:";
 const appRelease = new URL(document.currentScript?.src || document.baseURI).searchParams.get("v");
@@ -19,7 +19,8 @@ const pageSize = 12;
 
 const form = document.querySelector("#filters");
 const search = document.querySelector("#search");
-const year = document.querySelector("#year");
+const period = document.querySelector("#year");
+const periodParam = isIpHub ? "month" : "year";
 const platform = document.querySelector("#platform");
 const sort = document.querySelector("#sort");
 const categoryButtons = [...form.querySelectorAll("[data-category]")];
@@ -52,7 +53,14 @@ function normalize(value) {
 const searchText = new Map(catalog.items.map(item => [
   item.id, normalize([item.title, item.model, item.type, item.description].filter(Boolean).join(" ")),
 ]));
-const years = [...new Set(catalog.items.map(item => item.date.slice(0, 4)))].sort().reverse();
+const periods = [...new Set(catalog.items.map(item => item.date.slice(0, isIpHub ? 7 : 4)))].sort().reverse();
+
+function localizeMonths() {
+  const monthFormat = new Intl.DateTimeFormat(view.locale, { year: "numeric", month: "long", timeZone: "UTC" });
+  for (const option of period.options) {
+    if (option.value) option.textContent = monthFormat.format(new Date(option.value + "-01T00:00:00Z"));
+  }
+}
 
 function shareUrl(id) {
   if (isLocalFile && id) {
@@ -107,7 +115,7 @@ function renderArchive() {
 
 function renderHighlights() {
   const template = document.querySelector("#highlight-template");
-  const grid = document.querySelector("#highlights-grid");
+  const grid = document.querySelector(isIpHub ? "#ip-feature" : "#highlights-grid");
   grid.replaceChildren();
   for (const feature of catalog.featured ?? []) {
     const item = itemsById.get(feature.id);
@@ -133,10 +141,12 @@ function renderHighlights() {
       tile.querySelector(".highlight-media").hidden = true;
     }
     const titleKey = { "GONSIN at ISE 2027": "ise", Newsletter: "newsletter", "Case Studies": "caseStudies" }[feature.title];
-    tile.querySelector("h3").textContent = titleKey ? t(titleKey) : feature.title;
+    const heading = tile.querySelector("h3");
+    heading.textContent = titleKey ? t(titleKey) : feature.title;
+    if (!titleKey && item) heading.lang = view.contentLanguage;
     const label = tile.querySelector(".highlight-type");
     const labelKey = { "Exhibition preview": "exhibitionPreview", "Conference solution": "conferenceSolution",
-      "Project archive": "projectArchive" }[feature.label];
+      "Project archive": "projectArchive", "Featured post": "ipFeatured" }[feature.label];
     label.textContent = labelKey ? t(labelKey) : feature.label || "";
     label.hidden = !label.textContent;
     if (feature.category && item) {
@@ -148,8 +158,23 @@ function renderHighlights() {
     }
     grid.append(tile);
   }
-  document.querySelector("#highlights").hidden = !grid.childElementCount;
+  document.querySelector("#highlights").hidden = isIpHub || !grid.childElementCount;
+  if (isIpHub) grid.hidden = !grid.childElementCount;
   document.querySelector('[data-nav="highlights"]').hidden = !grid.childElementCount;
+}
+
+function renderIpProfiles() {
+  const profiles = document.querySelector("#ip-profiles");
+  for (const link of profiles.querySelectorAll("[data-profile]")) {
+    const key = link.dataset.profile;
+    const url = catalog.profiles?.[key];
+    link.hidden = !url;
+    if (url) {
+      link.href = url;
+      link.setAttribute("aria-label", t("ipProfile", view.platformNames[key]));
+    }
+  }
+  profiles.hidden = !profiles.querySelector("a:not([hidden])");
 }
 
 function renderCard(item) {
@@ -195,14 +220,14 @@ function renderResults() {
   results = catalog.items.filter(item => {
     const inCategory = selectedCategory === "all" || item.category === selectedCategory;
     return inCategory
-      && (!year.value || item.date.startsWith(year.value))
+      && (!period.value || item.date.startsWith(period.value))
       && (!platform.value || item.links[platform.value])
       && terms.every(term => searchText.get(item.id).includes(term));
   });
   if (sort.value === "oldest") results.reverse();
   grid.replaceChildren();
   shown = 0;
-  clear.hidden = !search.value.trim() && !year.value && !platform.value && sort.value === "newest" && selectedCategory === "all";
+  clear.hidden = !search.value.trim() && !period.value && !platform.value && sort.value === "newest" && selectedCategory === "all";
   empty.hidden = results.length > 0;
   appendPage();
 }
@@ -215,12 +240,12 @@ function selectCategory(value) {
 }
 
 function initializeFilters() {
-  for (const value of years) year.add(new Option(value, value));
+  for (const value of periods) period.add(new Option(value, value));
   for (const [key, label] of Object.entries(platforms)) platform.add(new Option(label, key));
   for (const button of categoryButtons) button.hidden = !categories.has(button.dataset.category);
   const params = new URLSearchParams(window.location.search);
   search.value = (params.get("q") || "").slice(0, 250);
-  year.value = years.includes(params.get("year")) ? params.get("year") : "";
+  period.value = periods.includes(params.get(periodParam)) ? params.get(periodParam) : "";
   platform.value = Object.hasOwn(platforms, params.get("platform")) ? params.get("platform") : "";
   sort.value = params.get("sort") === "oldest" ? "oldest" : "newest";
   selectCategory(params.get("category"));
@@ -231,7 +256,7 @@ function saveFilters() {
   const url = new URL(window.location.href);
   const values = {
     q: search.value.trim(),
-    year: year.value,
+    [periodParam]: period.value,
     platform: platform.value,
     sort: sort.value === "oldest" ? "oldest" : "",
     category: selectedCategory === "all" ? "" : selectedCategory,
@@ -313,7 +338,7 @@ function notifyCopy(id) {
     detailFeedback.textContent = t("copied");
     return;
   }
-  const pageCopyMessage = view.isGuide ? "guideCopied" : "libraryCopied";
+  const pageCopyMessage = view.isGuide ? "guideCopied" : isIpHub ? "ipCopied" : "libraryCopied";
   toast.textContent = t(isLocalFile ? "originalCopied" : id ? "resourceCopied" : pageCopyMessage);
   window.clearTimeout(toastTimer);
   toastTimer = window.setTimeout(() => { toast.textContent = ""; }, 3000);
@@ -397,19 +422,25 @@ if (isLocalFile) {
   document.querySelector("#detail-copy-label").textContent = t("copyOriginal");
 }
 
+function renderLibrary() {
+  if (isMainLibrary) renderArchive();
+  if (isIpHub) {
+    localizeMonths();
+    renderIpProfiles();
+  }
+  renderHighlights();
+  renderResults();
+}
+
 document.addEventListener("gonsinlocalechange", () => {
   if (view.isGuide) return;
   dateFormat = newDateFormat();
   if (isLocalFile) document.querySelector("#detail-copy-label").textContent = t("copyOriginal");
-  if (isMainLibrary) renderArchive();
-  renderHighlights();
-  renderResults();
+  renderLibrary();
 });
 
 if (!view.isGuide) {
   initializeFilters();
-  if (isMainLibrary) renderArchive();
-  renderHighlights();
-  renderResults();
+  renderLibrary();
   followHash();
 }

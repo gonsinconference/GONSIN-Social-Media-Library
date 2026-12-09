@@ -26,7 +26,7 @@
     fullWorkbook.href = sectionDownload.href;
     fullWorkbook.download = sectionDownload.download;
   }
-  const release = new URL(fullWorkbook.href).searchParams.get("v");
+  const release = new URL(document.currentScript?.src || document.baseURI).searchParams.get("v");
   const filename = fullWorkbook.download;
   const sheetName = view.sheetName;
   const isoDate = /^\d{4}-\d{2}-\d{2}$/;
@@ -111,7 +111,8 @@
         const tools = window.GonsinWeekly;
         if (sectionDownload) {
           const items = view.catalog.items;
-          linkKeys = tools.regionalDownloadLinkKeys.filter(key => items.some(item => item.links[key]));
+          const availableKeys = view.isIpHub ? tools.ipDownloadLinkKeys : tools.regionalDownloadLinkKeys;
+          linkKeys = availableKeys.filter(key => items.some(item => item.links[key]));
           records = items.map(item => ({ ...item, sourceType: item.type, model: item.model || "" }));
         } else {
           const response = await fetch(fullWorkbook.href);
@@ -255,7 +256,7 @@
   function downloadWorkbook(rows, links, name) {
     try {
       const tools = window.GonsinWeekly;
-      const bytes = tools.makeWorkbook(rows, window.XLSX, links, sheetName);
+      const bytes = tools.makeWorkbook(rows, window.XLSX, links, sheetName, { includeModel: !view.isIpHub });
       const url = URL.createObjectURL(new Blob([bytes], { type: tools.mime }));
       const link = document.createElement("a");
       link.href = url;
@@ -273,7 +274,7 @@
     event.preventDefault();
     if (!selection.length) return;
     const complete = selection.length === records.length && selectedLinks.length === linkKeys.length;
-    downloadWorkbook(selection, selectedLinks, complete ? filename : filename.replace(/-Library\.xlsx$/, "-Selection.xlsx"));
+    downloadWorkbook(selection, selectedLinks, complete ? filename : filename.replace(/(?:-Library)?\.xlsx$/, "-Selection.xlsx"));
   }
 
   fullWorkbook.addEventListener("click", async event => {

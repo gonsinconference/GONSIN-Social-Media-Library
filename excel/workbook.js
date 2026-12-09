@@ -16,6 +16,7 @@
   };
   const downloadLinkKeys = ["drive", "linkedin", "facebook", "youtube", "canva", "website"];
   const regionalDownloadLinkKeys = ["drive", "facebook", "youtube", "x", "pinterest", "instagram", "tiktok"];
+  const ipDownloadLinkKeys = ["linkedin", "facebook", "youtube"];
   const linkKeys = downloadLinkKeys.filter(key => key !== "website");
   const headers = [...detailColumns, ...linkKeys.map(key => linkColumns[key])].map(([name]) => name);
   const requiredHeaders = headers.slice(0, -1);
@@ -383,26 +384,28 @@
     return [...posts, ...articles].sort((a, b) => b.date.localeCompare(a.date));
   }
 
-  function spreadsheetRows(records, selectedLinks = linkKeys) {
-    const names = [...detailColumns, ...selectedLinks.map(key => linkColumns[key])].map(([name]) => name);
+  function spreadsheetRows(records, selectedLinks = linkKeys, { includeModel = true } = {}) {
+    const details = includeModel ? detailColumns : detailColumns.slice(0, -1);
+    const names = [...details, ...selectedLinks.map(key => linkColumns[key])].map(([name]) => name);
     return [names, ...records.map(record => [
       Math.round((Date.parse(record.date + "T00:00:00Z") - Date.UTC(1899, 11, 30)) / 86400000),
       record.sourceType,
       record.title,
-      record.model,
+      ...(includeModel ? [record.model] : []),
       ...selectedLinks.map(key => record.links[key] || ""),
     ])];
   }
 
-  function makeWorkbook(records, XLSX, selectedLinks = linkKeys, sheetName = "Social Media") {
-    const rows = spreadsheetRows(records, selectedLinks);
+  function makeWorkbook(records, XLSX, selectedLinks = linkKeys, sheetName = "Social Media", { includeModel = true } = {}) {
+    const details = includeModel ? detailColumns : detailColumns.slice(0, -1);
+    const rows = spreadsheetRows(records, selectedLinks, { includeModel });
     const [names] = rows;
     const sheet = XLSX.utils.aoa_to_sheet(rows);
-    sheet["!cols"] = [...detailColumns, ...selectedLinks.map(key => linkColumns[key])].map(([, wch]) => ({ wch }));
+    sheet["!cols"] = [...details, ...selectedLinks.map(key => linkColumns[key])].map(([, wch]) => ({ wch }));
     sheet["!autofilter"] = { ref: sheet["!ref"] };
     rows.slice(1).forEach((row, i) => {
       sheet["A" + (i + 2)].z = "yyyy-mm-dd";
-      for (let c = detailColumns.length; c < names.length; c++) {
+      for (let c = details.length; c < names.length; c++) {
         if (!row[c]) continue;
         const cell = sheet[XLSX.utils.encode_cell({ r: i + 1, c })];
         cell.l = { Target: row[c], Tooltip: names[c] };
@@ -415,7 +418,7 @@
 
   globalThis.GonsinWeekly = {
     readFile, readBook, readRecords, readHeader, formatDate, urlFromCell, splitLinks, publicUrl, titleKey,
-    hasInternalAddress, itemId, regionalDownloadLinkKeys, spanishDownloadLinkKeys: regionalDownloadLinkKeys,
+    hasInternalAddress, itemId, ipDownloadLinkKeys, regionalDownloadLinkKeys, spanishDownloadLinkKeys: regionalDownloadLinkKeys,
     readMarketingNews, normalizeNews, newsEntryKey, makeCatalog, encodeCatalog, downloadRecords, downloadLinkKeys,
     makeWorkbook, spreadsheetRows, headers, filename, mime,
   };

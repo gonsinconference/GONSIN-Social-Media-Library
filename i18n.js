@@ -31,8 +31,8 @@
     ipCopied: ["IP Creator Hub link copied.", "Enlace a IP Creator Hub copiado."],
     guideNav: ["User guide", "Guía de uso"],
     guideHeading: ["How to use the library", "Cómo usar la biblioteca"],
-    guideIntro: ["Find official GONSIN resources, share links and download a customized Excel list.",
-      "Encuentra recursos oficiales de GONSIN, comparte enlaces y descarga una lista de Excel a tu medida."],
+    guideIntro: ["Find official GONSIN resources and creator posts, share links and download a customized Excel list.",
+      "Encuentra recursos oficiales de GONSIN y publicaciones de sus creadores, comparte enlaces y descarga una lista de Excel a tu medida."],
     guideBack: ["Back to the library", "Volver a la biblioteca"],
     guideSkip: ["Skip to the user guide", "Saltar a la guía de uso"],
     guideShare: ["Share guide", "Compartir guía"],
@@ -41,10 +41,18 @@
     guideStepLanguage: ["Choose a language", "Elegir el idioma"],
     guideStepSearch: ["Find resources", "Buscar recursos"],
     guideStepShare: ["Open and share", "Abrir y compartir"],
+    guideIpEntry: ["Open the Library menu in the header and choose IP Creator Hub to see posts from GONSIN creator accounts.",
+      "En el encabezado, abre el menú Biblioteca y selecciona IP Creator Hub para ver las publicaciones de los creadores de GONSIN."],
+    guideIpFeatured: ["Select the featured post to open its details, or use the Social profiles icons to visit the LinkedIn, Facebook and YouTube profiles.",
+      "Abre la publicación destacada para ver sus detalles, o usa los iconos de Perfiles sociales para visitar los perfiles de LinkedIn, Facebook y YouTube."],
+    guideIpBrowse: ["In Browse IP posts, search by title or filter by month, platform and post type. Select a platform button to open the original post, or use the link icon to copy the card’s link.",
+      "En Explorar publicaciones, busca por título o filtra por mes, plataforma y tipo de publicación. Usa los botones para abrir la publicación original o el icono de enlace para copiar el enlace de la tarjeta."],
+    guideIpExcel: ["Select Download Excel to export IP posts by date range, post type and link type.",
+      "Selecciona Descargar Excel para exportar publicaciones por intervalo de fechas, tipo de publicación y tipo de enlace."],
+    guideIpOpen: ["Open IP Creator Hub",
+      "Abrir IP Creator Hub"],
     guideLanguageDirect: ["Open Spanish social media or French social media from the library header to browse posts in that language.",
       "En el encabezado de la biblioteca, selecciona Redes en español o Redes en francés para ver publicaciones en ese idioma."],
-    guideIpEntry: ["Open IP Creator Hub from the Library menu to browse posts from personal accounts.",
-      "Abre IP Creator Hub en el menú Biblioteca para ver publicaciones de cuentas personales."],
     guideLanguageMenu: ["The language menu changes the interface and this guide. When a library page offers to open a language section, you can go there or keep browsing.",
       "El menú de idioma cambia la interfaz y esta guía. Cuando aparezca una invitación en la biblioteca, podrás entrar a la sección correspondiente o seguir explorando."],
     guideLanguageBack: ["In a language section, use the left-arrow button at the top to return to the English library.",
@@ -232,7 +240,7 @@
     ipCopied: "Lien vers IP Creator Hub copié.",
     guideNav: "Guide d’utilisation",
     guideHeading: "Utiliser la médiathèque",
-    guideIntro: "Trouvez les ressources officielles de GONSIN, partagez des liens et téléchargez une liste Excel personnalisée.",
+    guideIntro: "Trouvez les ressources officielles et les publications des créateurs de GONSIN, partagez des liens et téléchargez une liste Excel personnalisée.",
     guideBack: "Retour à la médiathèque",
     guideSkip: "Aller au guide d’utilisation",
     guideShare: "Partager le guide",
@@ -241,8 +249,12 @@
     guideStepLanguage: "Choisir une langue",
     guideStepSearch: "Trouver des ressources",
     guideStepShare: "Ouvrir et partager",
+    guideIpEntry: "Dans l’en-tête, ouvrez le menu Médiathèque et sélectionnez IP Creator Hub pour voir les publications des créateurs de GONSIN.",
+    guideIpFeatured: "Ouvrez la publication à la une pour voir ses détails, ou utilisez les icônes de Profils sociaux pour consulter les profils LinkedIn, Facebook et YouTube.",
+    guideIpBrowse: "Dans Parcourir les publications, recherchez par titre ou filtrez par mois, plateforme et type de publication. Ouvrez la publication d’origine avec le bouton de sa plateforme, ou copiez le lien de la fiche avec l’icône de lien.",
+    guideIpExcel: "Sélectionnez Télécharger Excel pour exporter les publications par période, type de publication et type de lien.",
+    guideIpOpen: "Ouvrir IP Creator Hub",
     guideLanguageDirect: "Dans l’en-tête de la médiathèque, sélectionnez Réseaux en espagnol ou Réseaux en français pour consulter les publications dans cette langue.",
-    guideIpEntry: "Ouvrez IP Creator Hub dans le menu Médiathèque pour consulter les publications de comptes personnels.",
     guideLanguageMenu: "Le menu des langues traduit l’interface et ce guide. Si la médiathèque vous propose d’ouvrir la rubrique correspondante, vous pouvez la rejoindre ou poursuivre votre navigation.",
     guideLanguageBack: "Dans une rubrique par langue, utilisez le bouton avec la flèche vers la gauche pour revenir à la médiathèque en anglais.",
     guideLanguageAlt: "Accès aux rubriques en espagnol et en français et menu des langues ouvert",
@@ -450,7 +462,7 @@
     for (const link of document.querySelectorAll("[data-nav]")) {
       const destination = link.dataset.nav;
       if (destination === "guide") {
-        link.href = url({ page: "guide" });
+        link.href = url({ page: "guide", hash: isIpHub && !isGuide ? "guide-ip" : "" });
         if (isGuide) link.setAttribute("aria-current", "page");
       } else if (destination === "library" && isIpHub) {
         link.href = url({ section: "english", page: "", hash: "library" });

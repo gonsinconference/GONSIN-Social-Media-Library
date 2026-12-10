@@ -21,13 +21,14 @@
   <link rel="canonical" href="https://gonsinconference.github.io/GONSIN-Social-Media-Library/">
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="preload" href="assets/barlow.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261210-ip-guide">
+  <link rel="stylesheet" href="styles.css?v=20261210-keywords">
   <script src="catalog.js?v=0a0e7d5499efde2a6ea1c1" defer></script>
   <script src="catalog-es.js?v=0a0e7d5499efde2a6ea1c1" defer></script>
   <script src="catalog-fr.js?v=0a0e7d5499efde2a6ea1c1" defer></script>
   <script src="catalog-ip.js?v=a7cdaed5ef83aa25346b6f" defer></script>
-  <script src="i18n.js?v=20261210-ip-guide" defer></script>
-  <script src="app.js?v=20261210-ip-guide" defer></script>
+  <script src="i18n.js?v=20261210-keywords" defer></script>
+  <script src="keywords.js?v=20261210-keywords" defer></script>
+  <script src="app.js?v=20261210-keywords" defer></script>
   <script src="excel-download.js?v=a7cdaed5ef83aa25346b6f" defer></script>
   <title>GONSIN Social Media Library</title>
 </head>
@@ -168,16 +169,16 @@
         <div class="section-heading library-heading">
           <div>
             <h2 id="library-title" data-i18n="browse" tabindex="-1">Browse the library</h2>
-            <p id="library-description" data-i18n="find">Find a post by topic, product model or platform.</p>
+            <p id="library-description" data-i18n="find">Find posts by industry, application or product.</p>
           </div>
           <a class="button ip-download" data-excel-download data-section-download="ip" data-ip-only hidden href="GONSIN-IP-Creator-Hub.xlsx?v=a7cdaed5ef83aa25346b6f" download="GONSIN-IP-Creator-Hub.xlsx"><span data-i18n="download">Download Excel</span> <span aria-hidden="true">↓</span></a>
         </div>
         <form class="filters" id="filters" role="search" aria-label="Search and filter the library" data-i18n-label="searchLabel">
           <div class="search-row">
             <div class="search-field">
-              <label class="sr-only" for="search" data-i18n="search">Search titles and product models</label>
+              <label class="sr-only" for="search" data-i18n="search">Search titles, keywords or models</label>
               <span class="icon icon-search" aria-hidden="true"></span>
-              <input id="search" name="search" type="search" placeholder="Search titles and product models" data-i18n-placeholder="search" autocomplete="off">
+              <input id="search" name="search" type="search" placeholder="Search titles, keywords or models" data-i18n-placeholder="search" autocomplete="off">
             </div>
             <label class="select-field"><span class="sr-only" data-i18n="year">Year</span><select id="year" name="year"><option value="" data-i18n="allYears">All years</option></select></label>
             <label class="select-field"><span class="sr-only" data-i18n="platform">Platform</span><select id="platform" name="platform"><option value="" data-i18n="allPlatforms">All platforms</option></select></label>
@@ -268,7 +269,7 @@
             <h2 id="guide-search-title" data-i18n="guideStepSearch">Find resources</h2>
           </div>
           <ul>
-            <li data-i18n="guideSearchQuery">In Browse the library, enter a title keyword or product model.</li>
+            <li data-i18n="guideSearchQuery">In Browse the library, search by title, keyword or product model. Select a keyword on a post to find related resources.</li>
             <li data-i18n="guideSearchFilters">Combine year, platform and category filters. Select Clear filters to start over.</li>
             <li data-i18n="guideSearchHighlights">Open the Newsletter or Case Studies highlight to jump to its category.</li>
           </ul>
@@ -322,7 +323,7 @@
           <ul>
             <li data-i18n="guideIpEntry">Open the Library menu in the header and choose IP Creator Hub to see posts from GONSIN creator accounts.</li>
             <li data-i18n="guideIpFeatured">Select the featured post to open its details, or use the Social profiles icons to visit the LinkedIn, Facebook and YouTube profiles.</li>
-            <li data-i18n="guideIpBrowse">In Browse IP posts, search by title or filter by month, platform and post type. Select a platform button to open the original post, or use the link icon to copy the card’s link.</li>
+            <li data-i18n="guideIpBrowse">In Browse IP posts, search by title or keyword and filter by month, platform or post type. Select a platform to open the original post, or use the link icon to copy the card’s link.</li>
             <li data-i18n="guideIpExcel">Select Download Excel to export IP posts by date range, post type and link type.</li>
           </ul>
           <a class="button guide-library-link" href="?section=ip" data-nav="ip">
@@ -408,6 +409,7 @@
         <h2 id="detail-title"></h2>
         <p class="detail-model" id="detail-model" hidden></p>
         <p id="detail-description" hidden></p>
+        <ul class="resource-keywords detail-keywords" id="detail-keywords" aria-label="Keywords" role="list"></ul>
         <div class="detail-actions">
           <div id="detail-links" class="platform-links" aria-label="Original sources" data-i18n-label="sources"></div>
           <button class="button detail-share" type="button" id="detail-share" data-copy><span class="icon icon-link" aria-hidden="true"></span> <span id="detail-copy-label" data-i18n="copy">Copy link</span></button>
@@ -493,6 +495,7 @@
       </div>
       <h3><a class="resource-title"></a></h3>
       <p class="resource-model" hidden></p>
+      <ul class="resource-keywords" aria-label="Keywords" role="list"></ul>
       <div class="resource-footer">
         <div class="platform-links"></div>
         <button class="button icon-button resource-share" type="button" title="Copy resource link" data-copy>

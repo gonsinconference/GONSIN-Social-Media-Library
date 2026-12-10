@@ -2,6 +2,7 @@
 
 const view = window.gonsinView;
 const { t, catalog, isIpHub } = view;
+const { forItem: extractKeywords, normalize } = window.gonsinKeywords;
 const isMainLibrary = view.section === "english";
 const isLocalFile = window.location.protocol === "file:";
 const appRelease = new URL(document.currentScript?.src || document.baseURI).searchParams.get("v");
@@ -38,6 +39,8 @@ const detailShare = document.querySelector("#detail-share");
 const detailFeedback = document.querySelector("#detail-feedback");
 const toast = document.querySelector("#toast");
 const detailImage = document.querySelector("#detail-image");
+const library = document.querySelector("#library");
+const libraryTitle = document.querySelector("#library-title");
 
 let selectedCategory = "all";
 let shown = 0;
@@ -45,14 +48,17 @@ let results = [];
 let returnFocus = null;
 let toastTimer;
 
-function normalize(value) {
-  return value.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase()
-    .replace(/[^\p{L}\p{N}]+/gu, " ").trim();
-}
-
-const searchText = new Map(catalog.items.map(item => [
-  item.id, normalize([item.title, item.model, item.type, item.description].filter(Boolean).join(" ")),
-]));
+// Creator posts can reuse the product model when the official catalog has the same dated title.
+const datedTitle = item => item.date + "|" + normalize(item.title);
+const officialModels = new Map(isIpHub ? window.gonsinCatalog.items.filter(item => item.model)
+  .map(item => [datedTitle(item), item.model]) : []);
+const keywordIndex = new Map((view.isGuide ? [] : catalog.items).map(item => {
+  const tags = extractKeywords(item, officialModels.get(datedTitle(item)));
+  const terms = tags.flatMap(tag => [...Object.values(tag.labels), ...tag.aliases]);
+  const text = normalize([item.title, item.model, item.type, item.description, ...terms].filter(Boolean).join(" "));
+  return [item.id, { tags, text: " " + text + " " }];
+}));
+const abbreviations = new Set(["ai", "ia", "av", "ir", "fs", "pc"]);
 const periods = [...new Set(catalog.items.map(item => item.date.slice(0, isIpHub ? 7 : 4)))].sort().reverse();
 
 function localizeMonths() {
@@ -177,6 +183,23 @@ function renderIpProfiles() {
   profiles.hidden = !profiles.querySelector("a:not([hidden])");
 }
 
+function renderKeywords(list, item) {
+  const language = view.locale.split("-")[0];
+  list.setAttribute("aria-label", t("keywords"));
+  list.replaceChildren(...keywordIndex.get(item.id).tags.map(tag => {
+    const label = tag.labels[language] || tag.labels.en;
+    const row = document.createElement("li");
+    const button = document.createElement("button");
+    button.className = "keyword";
+    button.type = "button";
+    button.dataset.keyword = label;
+    button.setAttribute("aria-label", t("searchKeyword", label));
+    button.textContent = label;
+    row.append(button);
+    return row;
+  }));
+}
+
 function renderCard(item) {
   const card = resourceTemplate.content.firstElementChild.cloneNode(true);
   const title = card.querySelector(".resource-title");
@@ -195,6 +218,7 @@ function renderCard(item) {
     model.hidden = false;
   }
 
+  renderKeywords(card.querySelector(".resource-keywords"), item);
   card.querySelector(".platform-links").append(platformLinks(item));
   const copy = card.querySelector("[data-copy]");
   copy.dataset.copy = item.id;
@@ -216,13 +240,14 @@ function appendPage(focusNext = false) {
 }
 
 function renderResults() {
-  const terms = normalize(search.value).split(" ").filter(Boolean);
+  const terms = normalize(search.value).split(" ").filter(Boolean)
+    .map(term => abbreviations.has(term) ? " " + term + " " : term);
   results = catalog.items.filter(item => {
     const inCategory = selectedCategory === "all" || item.category === selectedCategory;
     return inCategory
       && (!period.value || item.date.startsWith(period.value))
       && (!platform.value || item.links[platform.value])
-      && terms.every(term => searchText.get(item.id).includes(term));
+      && terms.every(term => keywordIndex.get(item.id).text.includes(term));
   });
   if (sort.value === "oldest") results.reverse();
   grid.replaceChildren();
@@ -273,6 +298,12 @@ function updateFilters() {
   renderResults();
 }
 
+function focusLibrary() {
+  if (window.location.hash !== "#library") history.pushState(null, "", "#library");
+  libraryTitle.focus({ preventScroll: true });
+  library.scrollIntoView({ block: "start" });
+}
+
 function showResource(item, trigger = null) {
   returnFocus = trigger;
   const source = mediaImage(item);
@@ -295,6 +326,7 @@ function showResource(item, trigger = null) {
   description.textContent = item.description || "";
   description.hidden = !item.description;
 
+  renderKeywords(document.querySelector("#detail-keywords"), item);
   document.querySelector("#detail-links").replaceChildren(platformLinks(item));
   detailShare.dataset.copy = item.id;
   detailFeedback.textContent = "";
@@ -328,7 +360,7 @@ function closeResource() {
   if (focusTarget?.isConnected) {
     focusTarget.focus({ preventScroll: true });
   } else if (!focusTarget && !itemsById.has(window.location.hash.slice(1))) {
-    document.querySelector("#library-title").focus();
+    libraryTitle.focus();
   }
   returnFocus = null;
 }
@@ -379,15 +411,24 @@ loadMore.addEventListener("click", () => appendPage(true));
 document.addEventListener("click", event => {
   const resourceLink = event.target.closest("[data-resource]");
   const highlightLink = event.target.closest("[data-highlight-category]");
+  const keywordButton = event.target.closest("[data-keyword]");
   const unmodified = !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey;
+  if (keywordButton) {
+    if (resourceDialog.open) {
+      returnFocus = libraryTitle;
+      resourceDialog.close();
+    }
+    search.value = keywordButton.dataset.keyword;
+    updateFilters();
+    focusLibrary();
+    return;
+  }
   if (highlightLink && unmodified) {
     event.preventDefault();
     form.reset();
     selectCategory(highlightLink.dataset.highlightCategory);
     updateFilters();
-    if (window.location.hash !== "#library") history.pushState(null, "", "#library");
-    document.querySelector("#library-title").focus({ preventScroll: true });
-    document.querySelector("#library").scrollIntoView({ block: "start" });
+    focusLibrary();
     return;
   }
   if (resourceLink && unmodified) {

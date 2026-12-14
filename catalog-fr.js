@@ -22,16 +22,96 @@ window.gonsinFrenchCatalog = {
     },
     {
       "category": "projects",
-      "id": "fr-media-2026-11-27-gonsin-soutient-le-dialogue-national-sur-le-climat-et-la",
+      "id": "fr-media-2026-12-11-gonsin-solutions-av-multilingues-pour-les-reunions",
       "title": "Case Studies",
       "label": "Project archive",
       "image": {
-        "src": "fr-kyrgyzstan-2026-11-27.webp",
-        "alt": "GONSIN soutient le dialogue national sur le climat et la biodiversité au Kirghizistan"
+        "src": "libya-government-meeting-2026-12-07.webp",
+        "alt": "GONSIN | Solutions AV multilingues pour les réunions gouvernementales en Libye | ISE 2027",
+        "focus": "upper"
       }
     }
   ],
   "items": [
+    {
+      "id": "fr-media-2026-12-11-gonsin-solutions-av-multilingues-pour-les-reunions",
+      "date": "2026-12-11",
+      "category": "projects",
+      "type": "Project case",
+      "title": "GONSIN | Solutions AV multilingues pour les réunions gouvernementales en Libye | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/1yDJbj8oMM74pcor89aBGlgVY0ysZ7iiK?usp=sharing",
+        "facebook": "https://www.facebook.com/share/p/1CYHcqxrzP/",
+        "youtube": "https://youtube.com/post/UgkxCLFw09p4hE3_UHRRG6oNemJonEc4A18o?si=1W8Yat5vd9OT4cy5",
+        "pinterest": "https://pin.it/5Cg19v1ai",
+        "instagram": "https://www.instagram.com/p/DgzyTnoh8v9/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      },
+      "image": {
+        "src": "libya-government-meeting-2026-12-07.webp",
+        "alt": "GONSIN | Solutions AV multilingues pour les réunions gouvernementales en Libye | ISE 2027",
+        "focus": "upper"
+      }
+    },
+    {
+      "id": "fr-media-2026-12-10-gonsin-plateforme-de-gestion-des-conferences-smart-link",
+      "date": "2026-12-10",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN | Plateforme de gestion des conférences Smart Link et système sans papier | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/1RIUiRzoZ81iW2nj_o8VhDuzJtKI6BKcd?usp=sharing",
+        "facebook": "https://www.facebook.com/share/r/1DSoeA59xJ/",
+        "youtube": "https://youtube.com/shorts/iEClEZwvF8s?si=SW267e6OokopQB9o",
+        "pinterest": "https://pin.it/2qjCVpvNR",
+        "instagram": "https://www.instagram.com/reel/DgwzPQLgSqG/?utm_source=ig_web_copy_link&gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      },
+      "youtubeThumbnail": "iEClEZwvF8s"
+    },
+    {
+      "id": "fr-media-2026-12-09-moderniser-les-espaces-de-reunion-judiciaires-avec-les",
+      "date": "2026-12-09",
+      "category": "videos",
+      "type": "Video",
+      "title": "🏛️ Moderniser les espaces de réunion judiciaires avec les solutions sans papier GONSIN",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/1uUZW-WbVr827fSXf0cqlDwgxmo5i-2rA?usp=sharing",
+        "facebook": "https://www.facebook.com/share/r/1C6Z3zP7DW/",
+        "youtube": "https://youtube.com/shorts/ZPyqNNQTNs0?si=ng2gtkBROpmkUvet",
+        "pinterest": "https://pin.it/7ffXUL0gC",
+        "instagram": "https://www.instagram.com/reel/DguNSNaFX7_/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      },
+      "youtubeThumbnail": "ZPyqNNQTNs0"
+    },
+    {
+      "id": "fr-media-2026-12-08-systeme-de-conference-sans-papier-de-bureau-gonsin-pour",
+      "date": "2026-12-08",
+      "category": "videos",
+      "type": "Video",
+      "title": "Système de conférence sans papier de bureau GONSIN pour les réunions gouvernementales | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/1FWn70ULUUlzoaeo6zq0wNgJ0DBdANRtH?usp=sharing",
+        "facebook": "https://www.facebook.com/share/r/1KuJ6YMYxy/",
+        "youtube": "https://youtube.com/shorts/i6HAQoBVRcE?feature=share",
+        "pinterest": "https://pin.it/2UIS7fOny",
+        "instagram": "https://www.instagram.com/reel/DgrniE6BvLb/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      },
+      "youtubeThumbnail": "i6HAQoBVRcE"
+    },
+    {
+      "id": "fr-media-2026-12-07-comment-assurer-une-interpretation-sans-fil-flexible",
+      "date": "2026-12-07",
+      "category": "videos",
+      "type": "Video",
+      "title": "Comment assurer une interprétation sans fil flexible dans les grands espaces extérieurs ?",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/16nmOZIXu2NaIFNNVvuTTrrFHcf2AwltI?usp=sharing",
+        "facebook": "https://www.facebook.com/share/r/1A2rf61LUR/",
+        "youtube": "https://youtube.com/shorts/iOGubItJ6bI",
+        "pinterest": "https://pin.it/aBOC2Dy1S",
+        "instagram": "https://www.instagram.com/reel/DgpNlXCBlFW/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      },
+      "youtubeThumbnail": "iOGubItJ6bI"
+    },
     {
       "id": "fr-media-2026-12-03-apec-2026-comment-faire-participer-chacun-au-dialogue",
       "date": "2026-12-03",

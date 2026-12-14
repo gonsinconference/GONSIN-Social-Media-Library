@@ -11,27 +11,117 @@ window.gonsinSpanishCatalog = {
     },
     {
       "category": "newsletters",
-      "id": "es-media-2026-11-27-sistema-integrado-de-interpretacion-simultanea",
+      "id": "es-media-2026-12-11-gonsin-smart-link-sistema-de-debate-para-conferencias",
       "title": "Newsletter",
       "label": "Conference solution",
       "image": {
-        "src": "es-newsletter-2026-11-27.webp",
-        "alt": "Sistema integrado de interpretación simultánea inalámbrica de GONSIN para grandes recintos y espacios complejos",
+        "src": "es-smart-link-newsletter-2026-12-11.webp",
+        "alt": "GONSIN Smart Link + Sistema de debate para conferencias: Gestión unificada de múltiples salas y colaboración con IA",
         "focus": "upper"
       }
     },
     {
       "category": "projects",
-      "id": "es-media-2026-11-20-gonsin-facilita-el-dialogo-multilingue-en-el-dialogo",
+      "id": "es-media-2026-12-08-sistemas-audiovisuales-multilingues-de-gonsin-para",
       "title": "Case Studies",
       "label": "Project archive",
       "image": {
-        "src": "es-kyrgyzstan-climate-dialogue.webp",
-        "alt": ""
+        "src": "libya-government-meeting-2026-12-07.webp",
+        "alt": "Sistemas audiovisuales multilingües de GONSIN para reuniones gubernamentales en Libia",
+        "focus": "upper"
       }
     }
   ],
   "items": [
+    {
+      "id": "es-media-2026-12-11-gonsin-smart-link-sistema-de-debate-para-conferencias",
+      "date": "2026-12-11",
+      "category": "newsletters",
+      "type": "Newsletter",
+      "title": "GONSIN Smart Link + Sistema de debate para conferencias: Gestión unificada de múltiples salas y colaboración con IA",
+      "links": {
+        "drive": "https://drive.google.com/file/d/1lL5EcA4z4tlBcOAlgPLkdvVW3U1I2dE_/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/share/p/1Hj1LVscwX/",
+        "youtube": "https://youtube.com/post/Ugkx-OVeuVNyj5Lx2jTQdRUm-yyzosKCtAAm?si=ya_ZKoP6b06gpXip",
+        "x": "https://x.com/gonsin219588/status/2131275409023181047?a=uYGsKEvNl3fj0jIcmeY&s=20",
+        "pinterest": "https://pin.it/6Jvio2iTd",
+        "instagram": "https://www.instagram.com/p/DgzFjwjAQQ5/?utm_source=ig_web_copy_link"
+      },
+      "image": {
+        "src": "es-smart-link-newsletter-2026-12-11.webp",
+        "alt": "GONSIN Smart Link + Sistema de debate para conferencias: Gestión unificada de múltiples salas y colaboración con IA",
+        "focus": "upper"
+      }
+    },
+    {
+      "id": "es-media-2026-12-10-gonsin-smart-link-integracion-de-sistemas-de-debate-y",
+      "date": "2026-12-10",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN Smart Link: Integración de sistemas de debate y conferencias sin papel para centros de mando de emergencias",
+      "links": {
+        "drive": "https://drive.google.com/file/d/1OppS0-kQAoLOoLTKJ1bOYI8STduWbIS0/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/share/r/1Eb1QSQgBb/",
+        "youtube": "https://youtube.com/shorts/s_LEuASTLsI",
+        "x": "https://x.com/gonsin219588/status/2130960577203999021?a=JR6jBxgzBAyu0nwjxIU&s=20",
+        "pinterest": "https://pin.it/DcwExArFn",
+        "instagram": "https://www.instagram.com/reel/Dgw2V63hkAw/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        "tiktok": "https://www.tiktok.com/@gonsinconference_es/video/7717604692108397838?is_from_webapp=1&sender_device=pc&web_id=7662256172448204309"
+      },
+      "youtubeThumbnail": "s_LEuASTLsI"
+    },
+    {
+      "id": "es-media-2026-12-09-smart-link-de-gonsin-integra-sistemas-de-conferencias",
+      "date": "2026-12-09",
+      "category": "newsletters",
+      "type": "Newsletter",
+      "title": "Smart Link de GONSIN integra sistemas de conferencias sin papel",
+      "links": {
+        "drive": "https://drive.google.com/file/d/1Ds5QrI7wvhwwa4mFcCcOdJnxUO7-k1eY/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/share/p/1AJMJssSWq/",
+        "youtube": "https://youtube.com/post/Ugkxz1JnRKsARzRFVytlSu6kHvjEaX9FrhvQ?si=ZvEfp3R3LBOG-qIj",
+        "x": "https://x.com/gonsin219588/status/2130546417592938621?s=20",
+        "pinterest": "https://pin.it/6motRfFJY",
+        "instagram": "https://www.instagram.com/p/Dgt6ur5FCek/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      }
+    },
+    {
+      "id": "es-media-2026-12-08-sistemas-audiovisuales-multilingues-de-gonsin-para",
+      "date": "2026-12-08",
+      "category": "projects",
+      "type": "Project case",
+      "title": "Sistemas audiovisuales multilingües de GONSIN para reuniones gubernamentales en Libia",
+      "links": {
+        "drive": "https://drive.google.com/file/d/1bqn9wKG5Sl_xtueeHhRSgypp6iy1NXVu/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/share/p/1FHHSQprPb/",
+        "youtube": "https://youtube.com/post/UgkxwwFPmzQV8W5LnJ2Qw6T3tjuz3jfaK1ip?si=zaH92oZjhE4EJ4vI",
+        "x": "https://x.com/gonsin219588/status/2130184251404627987?a=bVAihbsBBpQ2zgr0NQ8&s=20",
+        "pinterest": "https://pin.it/6jUcbXhaO",
+        "instagram": "https://www.instagram.com/p/DgrVssRj--z/?utm_source=ig_web_copy_link"
+      },
+      "image": {
+        "src": "libya-government-meeting-2026-12-07.webp",
+        "alt": "Sistemas audiovisuales multilingües de GONSIN para reuniones gubernamentales en Libia",
+        "focus": "upper"
+      }
+    },
+    {
+      "id": "es-media-2026-12-07-gestion-inteligente-de-conferencias-smart-link-de-gonsin",
+      "date": "2026-12-07",
+      "category": "videos",
+      "type": "Video",
+      "title": "Gestión inteligente de conferencias Smart Link de GONSIN con integración de reuniones sin papel",
+      "links": {
+        "drive": "https://drive.google.com/file/d/1ZlPoXCjPnE9feQOxp1LyCNhn3ncfYmqk/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/share/r/1AFtNjQz7J/",
+        "youtube": "https://youtube.com/shorts/x9kwyKzQicE",
+        "x": "https://x.com/gonsin219588/status/2129822652647002191?s=20",
+        "pinterest": "https://pin.it/6vj6Y4LM7",
+        "instagram": "https://www.instagram.com/reel/Dgov6RoSmEl/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        "tiktok": "https://www.tiktok.com/@gonsinconference_es/video/7716442678514257182?is_from_webapp=1&sender_device=pc&web_id=7662256172448204309"
+      },
+      "youtubeThumbnail": "x9kwyKzQicE"
+    },
     {
       "id": "es-media-2026-12-04-modernizacion-de-los-espacios-de-reunion-judicial-con",
       "date": "2026-12-04",

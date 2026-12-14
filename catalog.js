@@ -7,26 +7,123 @@ window.gonsinCatalog = {
     },
     {
       "category": "newsletters",
-      "id": "media-2026-11-27-gonsin-wireless-simultaneous-interpretation-integration",
+      "id": "media-2026-12-10-gonsin-smart-link-conference-discussion-system-unified",
       "title": "Newsletter",
       "label": "Conference solution",
       "image": {
-        "src": "en-newsletter-2026-11-27.webp",
-        "alt": "GONSIN Wireless Simultaneous Interpretation Integration Solution for Large Complex Venues"
+        "src": "en-smart-link-newsletter-2026-12-10.webp",
+        "alt": "GONSIN Smart Link + Conference Discussion System: Unified Multi-Room Management & AI Collaboration | ISE 2027",
+        "focus": "upper"
       }
     },
     {
       "category": "projects",
-      "id": "media-2026-11-19-gonsin-supports-multilingual-dialogue-at-the-national",
+      "id": "media-2026-12-07-gonsin-multilingual-conference-av-for-government",
       "title": "Case Studies",
       "label": "Project archive",
       "image": {
-        "src": "featured-case.jpg",
-        "alt": "GONSIN Supports Multilingual Dialogue at the National Climate and Biodiversity Dialogue in Kyrgyzstan"
+        "src": "libya-government-meeting-2026-12-07.webp",
+        "alt": "GONSIN Multilingual Conference AV for Government Meetings in Libya | ISE 2027",
+        "focus": "upper"
       }
     }
   ],
   "items": [
+    {
+      "id": "media-2026-12-11-gonsin-smart-link-centralized-meeting-management-for",
+      "date": "2026-12-11",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN Smart Link | Centralized Meeting Management for Higher Education | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1F3GTthVigrDQlwQj1cPhOyD7daKfljsQ&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7537092865043120128/",
+        "facebook": "https://www.facebook.com/reel/1491814189594795/",
+        "youtube": "https://www.youtube.com/shorts/qdSh-62AGq8",
+        "canva": "https://www.canva.com/design/DAHdecGyNPw/iy4GP_5EBIqakDlLTSJTkw/edit"
+      },
+      "model": "Paperless Conference System / Central Control System & Matrix System / Conference Sound Reinforcement System"
+    },
+    {
+      "id": "media-2026-12-10-gonsin-smart-link-conference-discussion-system-unified",
+      "date": "2026-12-10",
+      "category": "newsletters",
+      "type": "Newsletter",
+      "title": "GONSIN Smart Link + Conference Discussion System: Unified Multi-Room Management & AI Collaboration | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1KYAo6MgLt6_cy7j4Bxh7k5bd7VuuG1v8&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7536717702703386625",
+        "facebook": "https://www.facebook.com/2003Gonsin/posts/pfbid0ETkn21kND9t4j7KfiHCeZkbkxBp9Ur9heWWsvTxY54w18SgYxDyan64poUTqTDmWl",
+        "canva": "https://www.canva.com/design/DAHcpsfOfgE/2OEOxX7RtHUKHh6FJXn6nA/edit?ui=eyJEIjp7IlQiOnsiQSI6IlBCNUJqRmJNc0ZKUFE4U1AifX19"
+      },
+      "model": "Smart Link Conference Management Platform / Conference Discussion",
+      "image": {
+        "src": "en-smart-link-newsletter-2026-12-10.webp",
+        "alt": "GONSIN Smart Link + Conference Discussion System: Unified Multi-Room Management & AI Collaboration | ISE 2027",
+        "focus": "upper"
+      }
+    },
+    {
+      "id": "media-2026-12-09-gonsin-smart-link-integrated-discussion-paperless",
+      "date": "2026-12-09",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN Smart Link: Integrated Discussion & Paperless Conferencing for Emergency Command | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1Z5C5VCDUBwnwY_rfnzrVcGXDenwa1fxS&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7536361281897811968/",
+        "facebook": "https://www.facebook.com/reel/4519221318351325/",
+        "youtube": "https://www.youtube.com/shorts/acI1CBv4MHo",
+        "canva": "https://www.canva.com/design/DAHdSv4AqgQ/DMukaJ-FAXNgwhMT-tUVxA/edit"
+      },
+      "model": "Smart Link Conference Management Platform / Paperless Conference System"
+    },
+    {
+      "id": "article-2026-12-09-centralized-platform-management-seamless-system",
+      "date": "2026-12-09",
+      "title": "Centralized Platform Management, Seamless System Integration：GONSIN Smart Link Conference Management Solution",
+      "category": "articles",
+      "type": "Article",
+      "links": {
+        "website": "https://www.gonsin.com/centralized-platform-management-seamless-system-integration-gonsin-smart-link-conference-management-solution.html",
+        "drive": "https://drive.google.com/open?id=1HGR4Peq_d9n5_6Go2iapJtlkMbKeL953&usp=drive_copy",
+        "canva": "https://www.canva.com/design/DAHcpsfOfgE/2OEOxX7RtHUKHh6FJXn6nA/edit?ui=eyJEIjp7IlQiOnsiQSI6IlBCdmRscFp3M1J3WjU0RmcifX19"
+      }
+    },
+    {
+      "id": "media-2026-12-08-gonsin-smart-link-integrates-paperless-conferencing-ise",
+      "date": "2026-12-08",
+      "category": "newsletters",
+      "type": "Newsletter",
+      "title": "GONSIN Smart Link Integrates Paperless Conferencing | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/open?id=18eWnCEyE71Y_UERpnyEeTv98N8MWjSKm&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7536005146028232704",
+        "facebook": "https://www.facebook.com/2003Gonsin/posts/pfbid0M5jmxbPxMpbeDohHFAtQCLgDr6syDWL7QaLJn8a6eGeEVJ9rWs1zDbZgiAkpDFEFl",
+        "canva": "https://www.canva.com/design/DAHcpsfOfgE/2OEOxX7RtHUKHh6FJXn6nA/edit?ui=eyJEIjp7IlQiOnsiQSI6IlBCdmRscFp3M1J3WjU0RmcifX19",
+        "website": "https://www.gonsin.com/centralized-platform-management-seamless-system-integration-gonsin-smart-link-conference-management-solution.html"
+      },
+      "model": "Smart Link Conference Management Platform"
+    },
+    {
+      "id": "media-2026-12-07-gonsin-multilingual-conference-av-for-government",
+      "date": "2026-12-07",
+      "category": "projects",
+      "type": "Project case",
+      "title": "GONSIN Multilingual Conference AV for Government Meetings in Libya | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/open?id=15sX-1WLr3cw0nd3dQTpby-kKkb5TYCX1&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7535638804297175040",
+        "facebook": "https://www.facebook.com/2003Gonsin/posts/pfbid02chk9fwRCX8fpMQAQAa4GeQUzWXfmodVVyf6yfHdLrsHYhQM4G26p1kUxhdDi1gdJl",
+        "canva": "https://www.canva.com/design/DAHPh-gKIlQ/AVboicq85nsrPX2VZnCDiA/edit?ui=eyJEIjp7IlQiOnsiQSI6IlBCZ0JnWmh3UFJxbk5ES0gifX19"
+      },
+      "model": "Paperless Conference System / 10000N / FS Wireless Simultaneous Interpretation System",
+      "image": {
+        "src": "libya-government-meeting-2026-12-07.webp",
+        "alt": "GONSIN Multilingual Conference AV for Government Meetings in Libya | ISE 2027",
+        "focus": "upper"
+      }
+    },
     {
       "id": "media-2026-12-04-gonsin-smart-link-conference-management-with-paperless",
       "date": "2026-12-04",
@@ -271,6 +368,18 @@ window.gonsinCatalog = {
       "model": "FS-FHSS Wireless Simultaneous Interpretation System & Z4 Full-Featured Digital Conference System"
     },
     {
+      "id": "article-2026-11-13-gonsin-simultaneous-interpretation-multiple-terminal",
+      "date": "2026-11-13",
+      "title": "GONSIN Simultaneous Interpretation Multiple Terminal Options for Different Venues",
+      "category": "articles",
+      "type": "Article",
+      "links": {
+        "website": "https://www.gonsin.com/gonsin-simultaneous-interpretation-solutions-for-different-venues-how-to-choose-the-right-terminal.html",
+        "drive": "https://drive.google.com/open?id=15w1oD6GAVMB1OEZtj5gAYW5BO5cgl0UD&usp=drive_copy",
+        "canva": "https://canva.link/1vry51zeg7tep7s"
+      }
+    },
+    {
       "id": "media-2026-11-12-gonsin-simultaneous-interpretation-multiple-terminal",
       "date": "2026-11-12",
       "category": "newsletters",
@@ -280,7 +389,8 @@ window.gonsinCatalog = {
         "drive": "https://drive.google.com/open?id=1bvmCxOaRn7dQgnZEs_9sECFeHvbX5uIE&usp=drive_copy",
         "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526579160140525568/",
         "facebook": "https://www.facebook.com/2003Gonsin/posts/pfbid02TC12NyXhVFQwi5zf6MmqzGHJGAhUGJK2jziE4V4eGnxSRfPDyJWMr4jf8KdLQWWol",
-        "canva": "https://www.canva.com/design/DAHar-X5f8c/vCL4rUZ8cgxIRho8JJCgEA/edit"
+        "canva": "https://www.canva.com/design/DAHar-X5f8c/vCL4rUZ8cgxIRho8JJCgEA/edit",
+        "website": "https://www.gonsin.com/gonsin-simultaneous-interpretation-solutions-for-different-venues-how-to-choose-the-right-terminal.html"
       }
     },
     {
@@ -426,6 +536,19 @@ window.gonsinCatalog = {
         "drive": "https://drive.google.com/drive/folders/198rjlqvtGCQ9RsuugzACc81-aiNPzw-e?usp=drive_link",
         "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7521503232704294913",
         "facebook": "https://www.facebook.com/2003Gonsin/posts/pfbid029Pr4V9pPA4ffWZKuCqZR9ANpCB1DnmJgDoz5gMpmPRUNhssRXDyksME9M5BuimFyl",
+        "canva": "https://canva.link/yh0qju3o3q0hb33",
+        "website": "https://www.gonsin.com/gonsin-electronic-voting-for-government-meetings-how-dual-voting-systems-improve-reliability-and-flexibility.html"
+      }
+    },
+    {
+      "id": "article-2026-10-29-gonsin-dual-voting-solution",
+      "date": "2026-10-29",
+      "title": "GONSIN Dual Voting Solution",
+      "category": "articles",
+      "type": "Article",
+      "links": {
+        "website": "https://www.gonsin.com/gonsin-electronic-voting-for-government-meetings-how-dual-voting-systems-improve-reliability-and-flexibility.html",
+        "drive": "https://drive.google.com/drive/folders/1UL-SEs2k6gYIEFAQihzsZL579JhU4FQa?usp=drive_link",
         "canva": "https://canva.link/yh0qju3o3q0hb33"
       }
     },

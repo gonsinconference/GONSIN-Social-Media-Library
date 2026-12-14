@@ -1,16 +1,79 @@
 window.gonsinIpCatalog = {
   "featured": [
     {
-      "id": "ip-media-2026-12-04-gonsin-smart-link-conference-management-with-paperless",
+      "id": "ip-media-2026-12-11-gonsin-smart-link-centralized-meeting-management-for",
       "label": "Featured post",
-      "title": "GONSIN Smart Link Conference Management with Paperless Conferencing ISE 2027",
+      "title": "GONSIN Smart Link | Centralized Meeting Management for Higher Education | ISE 2027",
       "image": {
-        "src": "ip-smart-link-2026-12-04.jpg",
-        "alt": ""
+        "src": "ip-smart-link-education-2026-12-11.webp",
+        "alt": "GONSIN Smart Link | Centralized Meeting Management for Higher Education | ISE 2027"
       }
     }
   ],
   "items": [
+    {
+      "id": "ip-media-2026-12-11-gonsin-smart-link-centralized-meeting-management-for",
+      "date": "2026-12-11",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN Smart Link | Centralized Meeting Management for Higher Education | ISE 2027",
+      "links": {
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7537335182031421442/",
+        "facebook": "https://www.facebook.com/reel/1861658455028713/",
+        "youtube": "https://www.youtube.com/shorts/XFMhYDycPys"
+      },
+      "youtubeThumbnail": "XFMhYDycPys",
+      "image": {
+        "src": "ip-smart-link-education-2026-12-11.webp",
+        "alt": "GONSIN Smart Link | Centralized Meeting Management for Higher Education | ISE 2027"
+      }
+    },
+    {
+      "id": "ip-media-2026-12-10-gonsin-smart-link-conference-discussion-system-unified",
+      "date": "2026-12-10",
+      "category": "newsletters",
+      "type": "Newsletter",
+      "title": "GONSIN Smart Link + Conference Discussion System: Unified Multi-Room Management & AI Collaboration | ISE 2027",
+      "links": {
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7536978726966865920/",
+        "facebook": "https://www.facebook.com/williamhuang.gonsin/posts/pfbid07q7sXA8XrL7hfWoLkiP47QEsn4WK6EUJf7UFvvmCKJpNKU6dn4iswA8nciVWVP6dl"
+      }
+    },
+    {
+      "id": "ip-media-2026-12-09-gonsin-smart-link-integrated-discussion-paperless",
+      "date": "2026-12-09",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN Smart Link: Integrated Discussion & Paperless Conferencing for Emergency Command | ISE 2027",
+      "links": {
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7536617525338537984/",
+        "facebook": "https://www.facebook.com/reel/1693938102524145/",
+        "youtube": "https://www.youtube.com/shorts/6rERJhIVcj4"
+      },
+      "youtubeThumbnail": "6rERJhIVcj4"
+    },
+    {
+      "id": "ip-media-2026-12-08-gonsin-smart-link-integrates-paperless-conferencing-ise",
+      "date": "2026-12-08",
+      "category": "newsletters",
+      "type": "Newsletter",
+      "title": "GONSIN Smart Link Integrates Paperless Conferencing | ISE 2027",
+      "links": {
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7536263192289726465/",
+        "facebook": "https://www.facebook.com/williamhuang.gonsin/posts/pfbid0Hyen26ktzmrLFQ74ZGjPhZ4zNqu1JSZcNgrkv1zcmdh6DDLFG3ab2f5NfdNuX3Kwl"
+      }
+    },
+    {
+      "id": "ip-media-2026-12-07-gonsin-multilingual-conference-av-for-government",
+      "date": "2026-12-07",
+      "category": "projects",
+      "type": "Project case",
+      "title": "GONSIN Multilingual Conference AV for Government Meetings in Libya | ISE 2027",
+      "links": {
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7535888057082826754/",
+        "facebook": "https://www.facebook.com/williamhuang.gonsin/posts/pfbid0WsxcznCeBbBSyDdWsEemVDVSC6e83foM2Pwy9PhZDCQkscuWL7LJWFCcVdFiCC2Jl"
+      }
+    },
     {
       "id": "ip-media-2026-12-04-gonsin-smart-link-conference-management-with-paperless",
       "date": "2026-12-04",

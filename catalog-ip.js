@@ -1,16 +1,81 @@
 window.gonsinIpCatalog = {
   "featured": [
     {
-      "id": "ip-media-2026-12-11-gonsin-smart-link-centralized-meeting-management-for",
+      "id": "ip-media-2026-12-18-gonsin-at-ise-2027-barcelona-one-connected-ai-conference",
       "label": "Featured post",
-      "title": "GONSIN Smart Link | Centralized Meeting Management for Higher Education | ISE 2027",
+      "title": "GONSIN at ISE 2027 Barcelona | One Connected AI Conference Ecosystem",
       "image": {
-        "src": "ip-smart-link-education-2026-12-11.webp",
-        "alt": "GONSIN Smart Link | Centralized Meeting Management for Higher Education | ISE 2027"
+        "src": "ip-ise-barcelona-2026-12-18.webp",
+        "alt": "GONSIN at ISE 2027 Barcelona | One Connected AI Conference Ecosystem"
       }
     }
   ],
   "items": [
+    {
+      "id": "ip-media-2026-12-18-gonsin-at-ise-2027-barcelona-one-connected-ai-conference",
+      "date": "2026-12-18",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN at ISE 2027 Barcelona | One Connected AI Conference Ecosystem",
+      "links": {
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7540617119416352769/",
+        "facebook": "https://www.facebook.com/reel/3837424283073657/",
+        "youtube": "https://www.youtube.com/shorts/xhsL9E18Klk"
+      },
+      "youtubeThumbnail": "xhsL9E18Klk",
+      "image": {
+        "src": "ip-ise-barcelona-2026-12-18.webp",
+        "alt": "GONSIN at ISE 2027 Barcelona | One Connected AI Conference Ecosystem"
+      }
+    },
+    {
+      "id": "ip-media-2026-12-17-gonsin-digital-ir-simultaneous-interpretation-for",
+      "date": "2026-12-17",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN Digital IR Simultaneous Interpretation for Multilingual Conferences | ISE 2027",
+      "links": {
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7539514654990012416/",
+        "facebook": "https://www.facebook.com/reel/1497766088990343/",
+        "youtube": "https://www.youtube.com/shorts/TCwjElWtghQ"
+      },
+      "youtubeThumbnail": "TCwjElWtghQ"
+    },
+    {
+      "id": "ip-media-2026-12-16-gonsin-digital-conference-system-at-an-energy-research",
+      "date": "2026-12-16",
+      "category": "projects",
+      "type": "Project case",
+      "title": "GONSIN Digital Conference System at an Energy Research Institute: Dual-Row Seating Coverage & Video Conferencing Integration | ISE 2027",
+      "links": {
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7539160709478170624/",
+        "facebook": "https://www.facebook.com/williamhuang.gonsin/posts/pfbid02nLMqNeCj3fSzhacoA8NKPUAY9wXyLEcfHcDxwY5UmbTL6jDk8k2YExq1oT5NZrCql"
+      }
+    },
+    {
+      "id": "ip-media-2026-12-15-gonsin-10000n-series-in-a-law-association-meeting-room",
+      "date": "2026-12-15",
+      "category": "projects",
+      "type": "Project case",
+      "title": "GONSIN 10000N Series in a Law Association Meeting Room: Clean Flush-Mounted Audio & Seamless Wired-Wireless Scalability | ISE 2027",
+      "links": {
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7538776091507728400/",
+        "facebook": "https://www.facebook.com/williamhuang.gonsin/posts/pfbid02QiJNdQagaKuaVzjjYmv6YUXWZCgU25HiAQpdAWjKaGeDSR5xxPgSTHKPRjJNCVDfl"
+      }
+    },
+    {
+      "id": "ip-media-2026-12-14-multi-room-av-management-at-international-conference",
+      "date": "2026-12-14",
+      "category": "videos",
+      "type": "Video",
+      "title": "Multi-Room AV Management at International Conference Center | GONSIN Smart Link",
+      "links": {
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7538482389988278272/",
+        "facebook": "https://www.facebook.com/reel/2336634170215160/",
+        "youtube": "https://www.youtube.com/shorts/6yCW8OrjKos"
+      },
+      "youtubeThumbnail": "6yCW8OrjKos"
+    },
     {
       "id": "ip-media-2026-12-11-gonsin-smart-link-centralized-meeting-management-for",
       "date": "2026-12-11",

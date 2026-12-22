@@ -11,12 +11,12 @@ window.gonsinFrenchCatalog = {
     },
     {
       "category": "newsletters",
-      "id": "fr-media-2026-12-03-apec-2026-comment-faire-participer-chacun-au-dialogue",
+      "id": "fr-media-2026-12-16-gonsin-smart-link-gestion-unifiee-des-systemes-de",
       "title": "Newsletter",
       "label": "Conference solution",
       "image": {
-        "src": "fr-apec-newsletter-2026-12-03.webp",
-        "alt": "🌍 APEC 2026 : comment faire participer chacun au dialogue multilatéral ?",
+        "src": "fr-smart-link-newsletter-2026-12-16.webp",
+        "alt": "GONSIN Smart Link : gestion unifiée des systèmes de discussion multi-salles | ISE 2027",
         "focus": "upper"
       }
     },
@@ -33,6 +33,70 @@ window.gonsinFrenchCatalog = {
     }
   ],
   "items": [
+    {
+      "id": "fr-media-2026-12-17-gonsin-smart-link-gestion-centralisee-des-reunions-dans",
+      "date": "2026-12-17",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN Smart Link | Gestion centralisée des réunions dans l’enseignement supérieur | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/1MPmLk1lxUDiVnPMC2SvJOW6NK2GjhbtJ?usp=sharing",
+        "facebook": "https://www.facebook.com/share/r/1JF8NmHsfS/",
+        "youtube": "https://youtube.com/shorts/2zkqXMr0fpE?si=J8-O3ZDPPLDgQJ2o",
+        "pinterest": "https://pin.it/3lAnV0Rg0",
+        "instagram": "https://www.instagram.com/reel/DhC8INhOlOr/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      },
+      "youtubeThumbnail": "2zkqXMr0fpE"
+    },
+    {
+      "id": "fr-media-2026-12-16-gonsin-smart-link-gestion-unifiee-des-systemes-de",
+      "date": "2026-12-16",
+      "category": "newsletters",
+      "type": "Newsletter",
+      "title": "GONSIN Smart Link : gestion unifiée des systèmes de discussion multi-salles | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/1T7Tp9kAJNXf2DYemtuLH6y2DMd3anSxd?usp=sharing",
+        "facebook": "https://www.facebook.com/share/p/19ojx9Ypm7/",
+        "youtube": "https://youtube.com/post/UgkxwtBsbTqpa0hqJpmfTSTR8rCzrkeNKBud?si=C_G_M8-b3KsSPdkA",
+        "pinterest": "https://pin.it/2RukCBhI9",
+        "instagram": "https://www.instagram.com/p/DhAOD9_B2Sr/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA=="
+      },
+      "image": {
+        "src": "fr-smart-link-newsletter-2026-12-16.webp",
+        "alt": "GONSIN Smart Link : gestion unifiée des systèmes de discussion multi-salles | ISE 2027",
+        "focus": "upper"
+      }
+    },
+    {
+      "id": "fr-media-2026-12-15-gonsin-smart-link-gestion-integree-des-conferences-pour",
+      "date": "2026-12-15",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN Smart Link : gestion intégrée des conférences pour le commandement d’urgence | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/1wZQmLDQyHedidPmosOGA-3X3AC_VC_tL?usp=sharing",
+        "facebook": "https://www.facebook.com/share/r/1EPgaiJKVM/",
+        "youtube": "https://youtube.com/shorts/SaoF_hN1cvM?feature=share",
+        "pinterest": "https://pin.it/7huFUz6d5",
+        "instagram": "https://www.instagram.com/reel/Dg9pwl3KP_T/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      },
+      "youtubeThumbnail": "SaoF_hN1cvM"
+    },
+    {
+      "id": "fr-media-2026-12-14-gonsin-smart-link-integration-de-la-conference-sans",
+      "date": "2026-12-14",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN Smart Link : intégration de la conférence sans papier | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/1XDQqx4oA8UEhptGbyD4-Hxst9J40J-MN?usp=drive_link",
+        "facebook": "https://www.facebook.com/share/v/19yfFWap4n/",
+        "youtube": "https://youtube.com/shorts/Zbte0BGeVYg?feature=share",
+        "pinterest": "https://pin.it/67LSmfJwo",
+        "instagram": "https://www.instagram.com/reel/Dg7HYwmAiYa/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      },
+      "youtubeThumbnail": "Zbte0BGeVYg"
+    },
     {
       "id": "fr-media-2026-12-11-gonsin-solutions-av-multilingues-pour-les-reunions",
       "date": "2026-12-11",

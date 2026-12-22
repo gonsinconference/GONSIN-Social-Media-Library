@@ -18,17 +18,106 @@ window.gonsinCatalog = {
     },
     {
       "category": "projects",
-      "id": "media-2026-12-07-gonsin-multilingual-conference-av-for-government",
+      "id": "media-2026-12-16-gonsin-digital-conference-system-at-an-energy-research",
       "title": "Case Studies",
       "label": "Project archive",
       "image": {
-        "src": "libya-government-meeting-2026-12-07.webp",
-        "alt": "GONSIN Multilingual Conference AV for Government Meetings in Libya | ISE 2027",
+        "src": "en-energy-research-institute-2026-12-16.webp",
+        "alt": "GONSIN Digital Conference System at an Energy Research Institute: Dual-Row Seating Coverage & Video Conferencing Integration | ISE 2027",
         "focus": "upper"
-      }
+      },
+      "caption": "Digital conferencing at an energy research institute"
     }
   ],
   "items": [
+    {
+      "id": "article-2026-12-21-intelligent-scene-coordination-smart-link-conference",
+      "date": "2026-12-21",
+      "title": "Intelligent Scene Coordination Smart Link Conference Management Solution",
+      "category": "articles",
+      "type": "Article",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1jjBP-cUxxZfdyWJKvXe7sLeFX1ohn5dT&usp=drive_copy",
+        "canva": "https://canva.link/e8c71ufrvglhokl"
+      }
+    },
+    {
+      "id": "media-2026-12-18-gonsin-at-ise-2027-barcelona-one-connected-ai-conference",
+      "date": "2026-12-18",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN at ISE 2027 Barcelona | One Connected AI Conference Ecosystem",
+      "links": {
+        "drive": "https://drive.google.com/open?id=15Azi4CaCNOL0IKeqRSh4L9nlS8qjW3Wa&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7540600094253883392/",
+        "facebook": "https://www.facebook.com/reel/1180901474587452/",
+        "youtube": "https://www.youtube.com/shorts/5kbY5-C9F-k",
+        "canva": "https://www.canva.com/d/isQmvWPxqLX5Bw0"
+      }
+    },
+    {
+      "id": "media-2026-12-17-gonsin-digital-ir-simultaneous-interpretation-for",
+      "date": "2026-12-17",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN Digital IR Simultaneous Interpretation for Multilingual Conferences | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1cTBOyHeSnqI4tiRTMjtTvCAEGnHGPfbu&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7539267213132734464/",
+        "facebook": "https://www.facebook.com/reel/1702248521284801/",
+        "youtube": "https://www.youtube.com/shorts/4NSN09DA7G4",
+        "canva": "https://www.canva.com/d/74Q3z4MZLgG5-Fq"
+      },
+      "model": "Digital IR Simultaneous Interpretation"
+    },
+    {
+      "id": "media-2026-12-16-gonsin-digital-conference-system-at-an-energy-research",
+      "date": "2026-12-16",
+      "category": "projects",
+      "type": "Project case",
+      "title": "GONSIN Digital Conference System at an Energy Research Institute: Dual-Row Seating Coverage & Video Conferencing Integration | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1Et6UXfB4ZI9AqxVSSc0IwH1cfdt_Ou0x&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7538892480042258432/",
+        "facebook": "https://www.facebook.com/2003Gonsin/posts/pfbid028gp7aW2qE1mh6SjM8vfdr25oKRvtBZV3bmfHeVUVe6HsYcRoxbQJY4kMGtHozveXl",
+        "canva": "https://www.canva.com/d/U3NVaAz-4jpFia8"
+      },
+      "model": "Digital Conference System",
+      "image": {
+        "src": "en-energy-research-institute-2026-12-16.webp",
+        "alt": "GONSIN Digital Conference System at an Energy Research Institute: Dual-Row Seating Coverage & Video Conferencing Integration | ISE 2027",
+        "focus": "upper"
+      }
+    },
+    {
+      "id": "media-2026-12-15-gonsin-10000n-series-in-a-law-association-meeting-room",
+      "date": "2026-12-15",
+      "category": "projects",
+      "type": "Project case",
+      "title": "GONSIN 10000N Series in a Law Association Meeting Room: Clean Flush-Mounted Audio & Seamless Wired-Wireless Scalability | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1hKVvU1QkwMx2-0oE7QPpF7cwwy1FQHxf&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7538535162159083520/",
+        "facebook": "https://www.facebook.com/2003Gonsin/posts/pfbid0NEaeKvFSGtUYPTdywK5GPoPg2aMBTgo7qLwtAqU8B4UQmYdj3qN1hcrfQVpT6krBl",
+        "canva": "https://www.canva.com/d/U3NVaAz-4jpFia8"
+      },
+      "model": "10000N Flush-Mounted Conference System"
+    },
+    {
+      "id": "media-2026-12-14-multi-room-av-management-at-international-conference",
+      "date": "2026-12-14",
+      "category": "videos",
+      "type": "Video",
+      "title": "Multi-Room AV Management at International Conference Center | GONSIN Smart Link",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1le0n_Yet0HDG5YBkeCB-jv2u_kvzsjjI&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7538179701396357120/",
+        "facebook": "https://www.facebook.com/reel/1482588720511060/",
+        "youtube": "https://www.youtube.com/shorts/RNGrsq1A9oo",
+        "canva": "https://www.canva.com/d/6jqXhSSHWwTihVS"
+      },
+      "model": "Smart Link Conference Management Platform"
+    },
     {
       "id": "media-2026-12-11-gonsin-smart-link-centralized-meeting-management-for",
       "date": "2026-12-11",

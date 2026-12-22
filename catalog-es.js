@@ -22,17 +22,102 @@ window.gonsinSpanishCatalog = {
     },
     {
       "category": "projects",
-      "id": "es-media-2026-12-08-sistemas-audiovisuales-multilingues-de-gonsin-para",
+      "id": "es-media-2026-12-17-sistema-de-conferencias-digital-gonsin-en-un-instituto",
       "title": "Case Studies",
       "label": "Project archive",
       "image": {
-        "src": "libya-government-meeting-2026-12-07.webp",
-        "alt": "Sistemas audiovisuales multilingües de GONSIN para reuniones gubernamentales en Libia",
+        "src": "es-instituto-energia-2026-12-17.webp",
+        "alt": "Sistema de conferencias digital GONSIN en un instituto de investigación energética: cobertura de la mesa central y los puestos perimetrales e integración con videoconferencia | ISE 2027",
         "focus": "upper"
-      }
+      },
+      "caption": "Conferencias digitales en un instituto de investigación energética"
     }
   ],
   "items": [
+    {
+      "id": "es-media-2026-12-18-interpretacion-simultanea-por-infrarrojos-digitales-de",
+      "date": "2026-12-18",
+      "category": "videos",
+      "type": "Video",
+      "title": "Interpretación simultánea por infrarrojos digitales de GONSIN para conferencias multilingües | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/file/d/1U07kyjqMZuym6PnZudh3rE-dpLWKTAyK/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/share/r/1PFxfCkDNX/",
+        "youtube": "https://youtube.com/shorts/dC8b3rPDPAM",
+        "x": "https://x.com/gonsin219588/status/2133815760141402217?a=puHMrkL81-AAyjv-zmY&s=20",
+        "pinterest": "https://pin.it/7tHVBSESU",
+        "instagram": "https://www.instagram.com/reel/DhFIRrfhFUO/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        "tiktok": "https://www.tiktok.com/@gonsinconference_es/video/7720531772236172574?is_from_webapp=1&sender_device=pc"
+      },
+      "youtubeThumbnail": "dC8b3rPDPAM"
+    },
+    {
+      "id": "es-media-2026-12-17-sistema-de-conferencias-digital-gonsin-en-un-instituto",
+      "date": "2026-12-17",
+      "category": "projects",
+      "type": "Project case",
+      "title": "Sistema de conferencias digital GONSIN en un instituto de investigación energética: cobertura de la mesa central y los puestos perimetrales e integración con videoconferencia | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/file/d/1pjctHsBxhTY-q33oD_yUW0bL0_wjlfmv/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/share/p/1EPxLXfyXB/",
+        "youtube": "https://youtube.com/post/Ugkxw3v2uysJoxy6KATeBPOPuM0Oxm_jMaK5?si=ZBopJALD7gnP0_Xf",
+        "x": "https://x.com/gonsin219588/status/2133406033787949284?a=Cs1OaWuYZwGQoz9vmgM&s=20",
+        "pinterest": "https://pin.it/WYExRBtob",
+        "instagram": "https://www.instagram.com/p/DhCOpYeEkQ8/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      },
+      "image": {
+        "src": "es-instituto-energia-2026-12-17.webp",
+        "alt": "Sistema de conferencias digital GONSIN en un instituto de investigación energética: cobertura de la mesa central y los puestos perimetrales e integración con videoconferencia | ISE 2027",
+        "focus": "upper"
+      }
+    },
+    {
+      "id": "es-media-2026-12-16-serie-10000n-de-gonsin-en-la-sala-de-reuniones-de-una",
+      "date": "2026-12-16",
+      "category": "projects",
+      "type": "Project case",
+      "title": "Serie 10000N de GONSIN en la sala de reuniones de una asociación jurídica: audio con montaje empotrado y ampliación con equipos cableados e inalámbricos | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/file/d/13-WX6Ecif6I19vz-R6IpZJWPI7NzNiX6/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/share/p/1NFxtv9hiQ/",
+        "youtube": "https://youtube.com/post/UgkxHiydz1QhctvSvM7o9YTAPyF6lsexdR9S?si=PeLBClQpKOVM-kN8",
+        "x": "https://x.com/gonsin219588/status/2133113969682641033?a=zAL_IMxOvVYtF6fpW4g&s=20",
+        "pinterest": "https://pin.it/42d7xDo6h",
+        "instagram": "https://www.instagram.com/p/DhAKEPcD08c/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      }
+    },
+    {
+      "id": "es-media-2026-12-15-gestion-audiovisual-av-multisala-en-un-centro-de",
+      "date": "2026-12-15",
+      "category": "videos",
+      "type": "Video",
+      "title": "Gestión audiovisual (AV) multisala en un centro de conferencias internacional | GONSIN Smart Link",
+      "links": {
+        "drive": "https://drive.google.com/file/d/1MMQ1EoRpEqfc_uTYQNNDYYfiO7SIHKjB/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/reel/2707637859707672/",
+        "youtube": "https://youtube.com/shorts/_Cm_pXij_lU",
+        "x": "https://x.com/gonsin219588/status/2132769516371489119?s=20",
+        "instagram": "https://www.instagram.com/reel/Dg9tAAbKQm3/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        "tiktok": "https://www.tiktok.com/@gonsinconference_es/video/7719458777182801182?is_from_webapp=1&sender_device=pc"
+      },
+      "youtubeThumbnail": "_Cm_pXij_lU"
+    },
+    {
+      "id": "es-media-2026-12-14-gonsin-smart-link-gestion-centralizada-de-reuniones-en",
+      "date": "2026-12-14",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN Smart Link | Gestión centralizada de reuniones en la educación superior | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/file/d/1n4Po7zAOGo6eCZgseHbTzlanBfwCXYgf/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/share/r/1FPoEQ9kb1/",
+        "youtube": "https://youtube.com/shorts/fXAE7wTIAjc",
+        "x": "https://x.com/gonsin219588/status/2132361479508939154?a=LJ-tnTrCPHT5jNg3ZhE&s=20",
+        "instagram": "https://www.instagram.com/reel/Dg9t3kKTv-s/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        "tiktok": "https://www.tiktok.com/@gonsinconference_es/video/7719040749270043934?is_from_webapp=1&sender_device=pc"
+      },
+      "youtubeThumbnail": "fXAE7wTIAjc"
+    },
     {
       "id": "es-media-2026-12-11-gonsin-smart-link-sistema-de-debate-para-conferencias",
       "date": "2026-12-11",

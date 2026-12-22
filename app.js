@@ -158,7 +158,7 @@ function renderHighlights() {
     if (feature.category && item) {
       const caption = tile.querySelector(".highlight-caption");
       const [topic, subtitle] = item.title.split(/\s+\|\s+/, 2);
-      caption.textContent = topic === "GONSIN" && subtitle ? subtitle : topic;
+      caption.textContent = feature.caption || (topic === "GONSIN" && subtitle ? subtitle : topic);
       caption.lang = view.contentLanguage;
       caption.hidden = false;
     }

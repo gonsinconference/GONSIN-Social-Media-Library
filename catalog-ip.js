@@ -1,16 +1,66 @@
 window.gonsinIpCatalog = {
   "featured": [
     {
-      "id": "ip-media-2026-12-18-gonsin-at-ise-2027-barcelona-one-connected-ai-conference",
+      "id": "ip-media-2026-12-25-gonsin-christmas-memories-and-ise-2027-invitation",
       "label": "Featured post",
-      "title": "GONSIN at ISE 2027 Barcelona | One Connected AI Conference Ecosystem",
+      "title": "GONSIN Christmas Memories and ISE 2027 Invitation",
       "image": {
-        "src": "ip-ise-barcelona-2026-12-18.webp",
-        "alt": "GONSIN at ISE 2027 Barcelona | One Connected AI Conference Ecosystem"
+        "src": "ip-christmas-2026-12-25.webp",
+        "alt": "GONSIN Christmas Memories and ISE 2027 Invitation"
       }
     }
   ],
   "items": [
+    {
+      "id": "ip-media-2026-12-25-gonsin-christmas-memories-and-ise-2027-invitation",
+      "date": "2026-12-25",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN Christmas Memories and ISE 2027 Invitation",
+      "links": {
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7542058528451190784/",
+        "facebook": "https://www.facebook.com/reel/1188390106892840/",
+        "youtube": "https://www.youtube.com/shorts/4I1lzsbxQe4"
+      },
+      "youtubeThumbnail": "4I1lzsbxQe4",
+      "image": {
+        "src": "ip-christmas-2026-12-25.webp",
+        "alt": "GONSIN Christmas Memories and ISE 2027 Invitation"
+      }
+    },
+    {
+      "id": "ip-media-2026-12-24-gonsin-christmas-special-invitation-to-ise-2027",
+      "date": "2026-12-24",
+      "category": "updates",
+      "type": "Seasonal",
+      "title": "GONSIN Christmas Special Invitation to ISE 2027",
+      "links": {
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7541799767123746816/",
+        "facebook": "https://www.facebook.com/williamhuang.gonsin/posts/pfbid02Nyq3d8RXg9TPJesuwcnFZUrX7V6RqxaYC7Kinhy1PAsfisR5X715X66jnAdrtd9Sl"
+      }
+    },
+    {
+      "id": "ip-media-2026-12-22-gonsin-conference-sound-reinforcement-system-in-a-large",
+      "date": "2026-12-22",
+      "category": "projects",
+      "type": "Project case",
+      "title": "GONSIN Conference Sound Reinforcement System in a Large Lecture Hall: Balanced PA Coverage for Tiered Seating & Balconies",
+      "links": {
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7542108267913850880/",
+        "facebook": "https://www.facebook.com/williamhuang.gonsin/posts/pfbid02zz32ELiB2kEyqgNuhCzj19SCKiWTPZ75VyHgDVD4fnVQLh9BVJbdrxHCecoAGWYgl"
+      }
+    },
+    {
+      "id": "ip-media-2026-12-21-gonsin-smart-link-intelligent-scene-coordination-across",
+      "date": "2026-12-21",
+      "category": "newsletters",
+      "type": "Newsletter",
+      "title": "GONSIN Smart Link: Intelligent Scene Coordination Across Various Sectors",
+      "links": {
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7541035788797640705/",
+        "facebook": "https://www.facebook.com/williamhuang.gonsin/posts/pfbid07J7MmN29dGJSD1jg4NGmEQeuASjEop4WoMAtGsxp4i8xvJLTwav7hbDTjqJj2RxZl"
+      }
+    },
     {
       "id": "ip-media-2026-12-18-gonsin-at-ise-2027-barcelona-one-connected-ai-conference",
       "date": "2026-12-18",

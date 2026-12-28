@@ -251,7 +251,7 @@ html[data-library-section="ip"] .library-heading { display: flex; align-items: c
 .highlight-cover .highlight-media { background: #f6f2ef; }
 .highlight-cover .highlight-media img { transform: none; }
 .highlight-focus-upper .highlight-media img { object-position: center 18%; }
-.highlight-focus-upper[data-highlight-category="newsletters"] .highlight-media img { object-position: center 12%; }
+.highlight-focus-upper[data-highlight-category="newsletters"] .highlight-media img { object-position: center 9.8%; }
 .highlight-content { display: flex; flex: 1; min-width: 0; align-items: end; justify-content: space-between; gap: 10px; padding: 15px 17px 17px; overflow-wrap: anywhere; }
 .highlight-content > div { min-width: 0; }
 .highlight-type { margin-bottom: 4px; color: var(--accent-dark); font-size: 11px; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; }
@@ -508,6 +508,7 @@ html[data-library-section="ip"] .search-row { grid-template-columns: minmax(150p
   .highlights-grid { grid-template-columns: 1fr; gap: 12px; margin-top: 14px; }
   .highlight { display: grid; grid-template-columns: minmax(125px, 39%) minmax(0, 1fr); }
   .highlight-media { align-self: center; aspect-ratio: 1.6; }
+  .highlight-focus-upper[data-highlight-category="newsletters"] .highlight-media img { object-position: center 12%; }
   .highlight-media img { object-position: center; }
   .highlight-content { align-items: center; padding: 11px; }
   .highlight h3 { font-size: 25px; }

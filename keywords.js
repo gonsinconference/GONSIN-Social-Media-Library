@@ -60,7 +60,7 @@
     keyword("Large venues", "Grandes recintos", "Grands espaces",
       /\b(?:(?:large|complex|high capacity) (?:recintos?|conference\w*|venues?|events?|spaces?)|large scale conferenc\w*|grandes? (?:y complejos? )?(?:recintos?|espacios?|eventos?|conferencias?|espaces?|sites?|conferences?)|(?:recintos?|espacios?|sites?) complej\w*|grands? (?:sites?|espaces?|evenements?))\b/),
     keyword("Conference centers", "Centros de conferencias", "Centres de conférences",
-      /\b(?:conference cent(?:er|re)\w*|centros? de conferencias?|centres? de conferences?)\b/),
+      /\b(?:convention exhibition venues?|conference cent(?:er|re)\w*|centros? de conferencias?|centres? de conferences?)\b/),
     keyword("Boardrooms", "Salas de juntas", "Salles du conseil",
       /\b(?:boardrooms?|board meetings?|salas? de juntas?|salles? (?:du|de) conseil)\b/),
     keyword("Auditoriums & theaters", "Auditorios y teatros", "Auditoriums et théâtres",
@@ -148,6 +148,11 @@
   ];
 
   const features = [
+    keyword("Scene coordination", "Coordinación de escenas", "Coordination de scénarios",
+      /\b(?:scene coordination|coordinacion (?:inteligente )?de escenas|coordination (?:intelligente )?(?:de |des )?scenarios)\b/),
+    keyword("Balanced sound coverage", "Cobertura sonora equilibrada", "Couverture sonore homogène",
+      /\b(?:balanced (?:pa|sound|audio) coverage|cobertura (?:acustica|sonora) equilibrada|couverture sonore homogene)\b/,
+      ["PA coverage", "cobertura acústica"]),
     keyword("Automatic camera tracking", "Seguimiento automático de cámara", "Suivi automatique de caméra",
       /\b(?:camera tracking|auto(?:matic)? tracking|seguimiento (?:automatico )?de (?:la |las )?camaras?|suivi (?:automatique )?des? camera\w*)\b/),
     keyword("Wireless voting", "Votación inalámbrica", "Vote sans fil",
@@ -253,7 +258,7 @@
       /\b(?:general director|picture sharing|director general|directeur general)\b/),
     keyword("Giveaways", "Sorteos", "Jeux-concours", /\b(?:join win|giveaway\w*|sorteos?|jeu concours)\b/),
     keyword("Cross-industry applications", "Aplicaciones multisectoriales", "Applications multisectorielles",
-      /\b(?:across industries|diverse industries|multiple sectors|diversos sectores|multiples sectores|tous les secteurs|multisector\w*)\b/),
+      /\b(?:across industries|diverse industries|multiple sectors|various sectors|distintos sectores|diversos sectores|multiples sectores|tous les secteurs|multisector\w*)\b/),
     keyword("Conference architecture", "Arquitectura de conferencias", "Architecture de conférence",
       /\b(?:conference architecture|arquitectura de conferencias|architecture de conference)\b/),
     keyword("Cost efficiency", "Optimización de costes", "Optimisation des coûts",
@@ -265,7 +270,7 @@
     keyword("Industrial design", "Diseño industrial", "Design industriel",
       /\b(?:industrial design|diseno industrial|design industriel)\b/),
     keyword("Holiday season", "Temporada festiva", "Période des fêtes",
-      /\b(?:season s greetings|celebrate the season|celebra la temporada|periode des fetes)\b/),
+      /\b(?:season s greetings|seasons greetings|celebrate the season|celebra la temporada|periode des fetes)\b/),
     keyword("Mobile shortcuts", "Accesos directos en el móvil", "Raccourcis mobiles",
       /\b(?:shortcut on your phone|acceso directo en tu telefono|website into an app|raccourci sur votre telephone)\b/),
     keyword("Zhejiang Fuye Group", "Zhejiang Fuye Group", "Zhejiang Fuye Group", /\bzhejiang fuye group\b/),

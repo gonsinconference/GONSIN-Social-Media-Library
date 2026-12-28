@@ -7,29 +7,98 @@ window.gonsinCatalog = {
     },
     {
       "category": "newsletters",
-      "id": "media-2026-12-10-gonsin-smart-link-conference-discussion-system-unified",
+      "id": "media-2026-12-21-gonsin-smart-link-intelligent-scene-coordination-across",
       "title": "Newsletter",
       "label": "Conference solution",
       "image": {
-        "src": "en-smart-link-newsletter-2026-12-10.webp",
-        "alt": "GONSIN Smart Link + Conference Discussion System: Unified Multi-Room Management & AI Collaboration | ISE 2027",
+        "src": "en-smart-link-scenes-2026-12-21.webp",
+        "alt": "GONSIN Smart Link: Intelligent Scene Coordination Across Various Sectors",
         "focus": "upper"
-      }
+      },
+      "caption": "Smart Link scene coordination across industries"
     },
     {
       "category": "projects",
-      "id": "media-2026-12-16-gonsin-digital-conference-system-at-an-energy-research",
+      "id": "media-2026-12-22-gonsin-conference-sound-reinforcement-system-in-a-large",
       "title": "Case Studies",
       "label": "Project archive",
       "image": {
-        "src": "en-energy-research-institute-2026-12-16.webp",
-        "alt": "GONSIN Digital Conference System at an Energy Research Institute: Dual-Row Seating Coverage & Video Conferencing Integration | ISE 2027",
+        "src": "en-lecture-hall-2026-12-22.webp",
+        "alt": "GONSIN Conference Sound Reinforcement System in a Large Lecture Hall: Balanced PA Coverage for Tiered Seating & Balconies",
         "focus": "upper"
       },
-      "caption": "Digital conferencing at an energy research institute"
+      "caption": "Sound reinforcement for a large lecture hall"
     }
   ],
   "items": [
+    {
+      "id": "article-2026-12-26-gonsin-smart-link-empowering-large-scale-convention",
+      "date": "2026-12-26",
+      "title": "GONSIN Smart Link Empowering Large-Scale Convention & Exhibition Venues",
+      "category": "articles",
+      "type": "Article",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1PaaK7kPPNsBMOCKTJ1wdUTFHNUyDRUWI&usp=drive_copy",
+        "canva": "https://canva.link/hh86irm6zc8ynjh"
+      }
+    },
+    {
+      "id": "media-2026-12-25-gonsin-christmas-memories-and-ise-2027-invitation",
+      "date": "2026-12-25",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN Christmas Memories and ISE 2027 Invitation",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1oMmpBbHRQ6sxb2K97iE7Nv7Q0vqm9ZEN&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7542052221056872448/",
+        "facebook": "https://www.facebook.com/reel/1919032416185220/",
+        "youtube": "https://www.youtube.com/shorts/Ddl5pTW7yPo"
+      }
+    },
+    {
+      "id": "media-2026-12-24-gonsin-christmas-special-invitation-to-ise-2027",
+      "date": "2026-12-24",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN Christmas Special Invitation to ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1msCg1n3agr1oeM-7admv-Yl_3jk3SUj1&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7541799346829438976/",
+        "facebook": "https://www.facebook.com/reel/2891236627929879/",
+        "youtube": "https://www.youtube.com/shorts/ZTCTsavXx-o"
+      }
+    },
+    {
+      "id": "media-2026-12-23-gonsin-seasons-greetings",
+      "date": "2026-12-23",
+      "category": "updates",
+      "type": "Seasonal",
+      "title": "GONSIN Seasons Greetings",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1orEKXhA4mfSvVqRnaIZIgcL05Z3VJ1su&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7541430003423514624/",
+        "facebook": "https://www.facebook.com/2003Gonsin/posts/pfbid0BM8W8Ga3dze8fqhPSUD4h84pAFhggBouuZ8P88LUFYoB7YMnWSbbGyTUB577Ru7xl"
+      }
+    },
+    {
+      "id": "media-2026-12-22-gonsin-conference-sound-reinforcement-system-in-a-large",
+      "date": "2026-12-22",
+      "category": "projects",
+      "type": "Project case",
+      "title": "GONSIN Conference Sound Reinforcement System in a Large Lecture Hall: Balanced PA Coverage for Tiered Seating & Balconies",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1GPxXOSpATypPoCdXHhOZOxVyCAXUdsia&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7541068502665801728/",
+        "facebook": "https://www.facebook.com/2003Gonsin/posts/pfbid034xU9wyCdtd667Vhxtd9v1GFPPi1f8iiW6ddkPLbk6ni6ouXwwLxkaYyEvGxjRgcAl",
+        "canva": "https://www.canva.com/d/EGgRSBDuCstb06c"
+      },
+      "model": "Conference Sound Reinforcement System",
+      "image": {
+        "src": "en-lecture-hall-2026-12-22.webp",
+        "alt": "GONSIN Conference Sound Reinforcement System in a Large Lecture Hall: Balanced PA Coverage for Tiered Seating & Balconies",
+        "focus": "upper"
+      }
+    },
     {
       "id": "article-2026-12-21-intelligent-scene-coordination-smart-link-conference",
       "date": "2026-12-21",
@@ -39,6 +108,25 @@ window.gonsinCatalog = {
       "links": {
         "drive": "https://drive.google.com/open?id=1jjBP-cUxxZfdyWJKvXe7sLeFX1ohn5dT&usp=drive_copy",
         "canva": "https://canva.link/e8c71ufrvglhokl"
+      }
+    },
+    {
+      "id": "media-2026-12-21-gonsin-smart-link-intelligent-scene-coordination-across",
+      "date": "2026-12-21",
+      "category": "newsletters",
+      "type": "Newsletter",
+      "title": "GONSIN Smart Link: Intelligent Scene Coordination Across Various Sectors",
+      "links": {
+        "drive": "https://drive.google.com/open?id=1NHIbGYN0ASYNlrVhN0_mX5cWKULnboes&usp=drive_copy",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7540709236939534336/",
+        "facebook": "https://www.facebook.com/2003Gonsin/posts/pfbid02a46Pu227RDbWUADcAchDXA4GwLHjY2DKsokD4oMTxkzYGAB9iVwUZSPsVudR2qDyl",
+        "canva": "https://www.canva.com/d/v6ZvdyzWQV3IloB"
+      },
+      "model": "Smart Link Conference Management Platform",
+      "image": {
+        "src": "en-smart-link-scenes-2026-12-21.webp",
+        "alt": "GONSIN Smart Link: Intelligent Scene Coordination Across Various Sectors",
+        "focus": "upper"
       }
     },
     {

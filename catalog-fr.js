@@ -22,17 +22,93 @@ window.gonsinFrenchCatalog = {
     },
     {
       "category": "projects",
-      "id": "fr-media-2026-12-11-gonsin-solutions-av-multilingues-pour-les-reunions",
+      "id": "fr-media-2026-12-23-gonsin-systeme-de-conference-numerique-pour-un-institut",
       "title": "Case Studies",
       "label": "Project archive",
       "image": {
-        "src": "libya-government-meeting-2026-12-07.webp",
-        "alt": "GONSIN | Solutions AV multilingues pour les réunions gouvernementales en Libye | ISE 2027",
+        "src": "fr-institut-energie-2026-12-23.webp",
+        "alt": "GONSIN | Système de conférence numérique pour un institut de recherche énergétique | ISE 2027",
         "focus": "upper"
-      }
+      },
+      "caption": "Conférence numérique dans un institut de recherche énergétique"
     }
   ],
   "items": [
+    {
+      "id": "fr-media-2026-12-25-joyeux-noel-de-la-part-de-gonsin",
+      "date": "2026-12-25",
+      "category": "videos",
+      "type": "Video",
+      "title": "🎄 Joyeux Noël de la part de GONSIN !",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/1LUwo9c4SMmEEn4Kr7ionuq8l582vDiZF?usp=sharing",
+        "facebook": "https://www.facebook.com/share/r/1HCVPzSY81/",
+        "youtube": "https://youtube.com/shorts/HFMLEJALGco?si=2fxiFjwiCELyhFrD",
+        "pinterest": "https://pin.it/3Dk5ZPakp",
+        "instagram": "https://www.instagram.com/reel/DhXJdfZhljk/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      },
+      "youtubeThumbnail": "HFMLEJALGco"
+    },
+    {
+      "id": "fr-media-2026-12-24-joyeux-noel-et-meilleurs-vux-de-gonsin-rendez-vous-a",
+      "date": "2026-12-24",
+      "category": "updates",
+      "type": "Seasonal",
+      "title": "🎄✨ Joyeux Noël et meilleurs vœux de GONSIN ! Rendez-vous à l’ISE 2027 !",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/1A3Kwm6bu7MHT6PlJoli8AYTEknYSRhB5?usp=sharing",
+        "facebook": "https://www.facebook.com/share/p/1D5E4CuUsx/",
+        "pinterest": "https://pin.it/1RVQbWg80",
+        "instagram": "https://www.instagram.com/p/DhUlIdCBqmi/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      }
+    },
+    {
+      "id": "fr-media-2026-12-23-gonsin-systeme-de-conference-numerique-pour-un-institut",
+      "date": "2026-12-23",
+      "category": "projects",
+      "type": "Project case",
+      "title": "GONSIN | Système de conférence numérique pour un institut de recherche énergétique | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/1mokJDmajnx9Xmfpk2RhhfTxnVccjMYqP?usp=sharing",
+        "facebook": "https://www.facebook.com/share/p/14whHDZ9k4n/",
+        "pinterest": "https://pin.it/XQoiUBMqA",
+        "instagram": "https://www.instagram.com/p/DhSeHbHT4-2/?utm_source=ig_web_copy_link&gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      },
+      "image": {
+        "src": "fr-institut-energie-2026-12-23.webp",
+        "alt": "GONSIN | Système de conférence numérique pour un institut de recherche énergétique | ISE 2027",
+        "focus": "upper"
+      }
+    },
+    {
+      "id": "fr-media-2026-12-22-gonsin-10000n-audio-encastre-et-flexibilite-filaire-sans",
+      "date": "2026-12-22",
+      "category": "projects",
+      "type": "Project case",
+      "title": "GONSIN 10000N | Audio encastré et flexibilité filaire/sans fil pour le secteur juridique | ISE 2027",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/1Gle2c7MRxvHvCEA6qB1sNYphxwnPK0M5?usp=sharing",
+        "facebook": "https://www.facebook.com/share/p/19E4mMPpKu/",
+        "youtube": "https://youtube.com/post/UgkxzxgaGHQwGm0qNLBl16w1Tg8CMz-AbTDQ?si=bMQ1dDDD5nG2bISL",
+        "pinterest": "https://pin.it/5XQ7LtIrr",
+        "instagram": "https://www.instagram.com/p/DhPyc9JHzSK/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      }
+    },
+    {
+      "id": "fr-media-2026-12-21-gestion-av-multi-salles-dans-un-centre-de-conferences",
+      "date": "2026-12-21",
+      "category": "videos",
+      "type": "Video",
+      "title": "Gestion AV multi-salles dans un centre de conférences international | GONSIN Smart Link",
+      "links": {
+        "drive": "https://drive.google.com/drive/folders/1aGL7OKQiVPbyz3FxF_a_bjg9GK9hyxfe?usp=sharing",
+        "facebook": "https://www.facebook.com/share/r/1GBREuaGDo/",
+        "youtube": "https://youtube.com/shorts/03LU2dKpM50?feature=share",
+        "pinterest": "https://pin.it/qbp5OdJ3M",
+        "instagram": "https://www.instagram.com/reel/DhNHH_kOyDJ/?utm_source=ig_web_copy_link&gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+      },
+      "youtubeThumbnail": "03LU2dKpM50"
+    },
     {
       "id": "fr-media-2026-12-17-gonsin-smart-link-gestion-centralisee-des-reunions-dans",
       "date": "2026-12-17",

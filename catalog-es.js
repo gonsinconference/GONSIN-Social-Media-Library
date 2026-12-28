@@ -11,29 +11,118 @@ window.gonsinSpanishCatalog = {
     },
     {
       "category": "newsletters",
-      "id": "es-media-2026-12-11-gonsin-smart-link-sistema-de-debate-para-conferencias",
+      "id": "es-media-2026-12-22-gonsin-smart-link-coordinacion-inteligente-de-escenas-en",
       "title": "Newsletter",
       "label": "Conference solution",
       "image": {
-        "src": "es-smart-link-newsletter-2026-12-11.webp",
-        "alt": "GONSIN Smart Link + Sistema de debate para conferencias: Gestión unificada de múltiples salas y colaboración con IA",
+        "src": "es-smart-link-escenas-2026-12-22.webp",
+        "alt": "GONSIN Smart Link: coordinación inteligente de escenas en distintos sectores",
+        "focus": "upper"
+      },
+      "caption": "Smart Link y la coordinación de escenas en distintos sectores"
+    },
+    {
+      "category": "projects",
+      "id": "es-media-2026-12-23-sistema-de-refuerzo-sonoro-gonsin-para-grandes",
+      "title": "Case Studies",
+      "label": "Project archive",
+      "image": {
+        "src": "es-auditorio-2026-12-23.webp",
+        "alt": "Sistema de refuerzo sonoro GONSIN para grandes auditorios: cobertura acústica equilibrada en gradas y balcones",
+        "focus": "upper"
+      },
+      "caption": "Refuerzo sonoro para grandes auditorios"
+    }
+  ],
+  "items": [
+    {
+      "id": "es-media-2026-12-25-abre-tu-regalo-y-descubre-tu-invitacion-a-ise-2027",
+      "date": "2026-12-25",
+      "category": "videos",
+      "type": "Video",
+      "title": "¡Abre tu regalo y descubre tu invitación a ISE 2027! 🎁 | Especial de Navidad de GONSIN",
+      "links": {
+        "drive": "https://drive.google.com/file/d/1AoFNJFhb7GelkXea02CKShR_lUZ0u-Qc/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/share/r/1AVsoRHnKP/",
+        "youtube": "https://youtube.com/shorts/auOXhVLBwZE?si=fUItbWoJnosgVJSP",
+        "x": "https://x.com/gonsin219588/status/2136284403932495902?Dk=B6xJxgjst8PlXC6Rq2A&s=20",
+        "pinterest": "https://pin.it/tEbEm7ZWX",
+        "instagram": "https://www.instagram.com/reel/DhWrhyNT4ZP/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        "tiktok": "https://www.tiktok.com/@gonsinconference_es/video/7723057917519252767?is_from_webapp=1&sender_device=pc"
+      },
+      "youtubeThumbnail": "auOXhVLBwZE"
+    },
+    {
+      "id": "es-media-2026-12-24-feliz-navidad-y-prospero-ano-nuevo-2027-de-parte-de-todo",
+      "date": "2026-12-24",
+      "category": "updates",
+      "type": "Seasonal",
+      "title": "🎄 ¡Feliz Navidad y próspero Año Nuevo 2027 de parte de todo el equipo de GONSIN!",
+      "links": {
+        "facebook": "https://www.facebook.com/share/p/1BNxri6wA1/",
+        "youtube": "https://youtube.com/post/UgkxA5fpAooIlvpb5XF0KuNq5_EPByzlwe0H?si=0RKpJxLVJFX_dQNh",
+        "x": "https://x.com/gonsin219588/status/2136009372778262995?LW=9-j_lKz5l_yjqAyH1Sg&s=20",
+        "pinterest": "https://pin.it/1C6S303vv",
+        "instagram": "https://www.instagram.com/p/DhUvQMNEjzY/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        "tiktok": "https://www.tiktok.com/@gonsinconference_es/photo/7722778384723348750?is_from_webapp=1&sender_device=pc"
+      }
+    },
+    {
+      "id": "es-media-2026-12-23-sistema-de-refuerzo-sonoro-gonsin-para-grandes",
+      "date": "2026-12-23",
+      "category": "projects",
+      "type": "Project case",
+      "title": "Sistema de refuerzo sonoro GONSIN para grandes auditorios: cobertura acústica equilibrada en gradas y balcones",
+      "links": {
+        "drive": "https://drive.google.com/file/d/1yVmaWDSpI94Z6Pg4STWoNzo7y5MCeaJe/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/share/p/1A7GF2knhj/",
+        "youtube": "https://youtube.com/post/UgkxDr_JfMvJlBBuUHcVBGkQIRYXs29blGsi?si=YElHJ6wrLYCcpZkV",
+        "x": "https://x.com/gonsin219588/status/2135617538235244915?s=20",
+        "instagram": "https://www.instagram.com/p/DhR8at4D5In/?utm_source=ig_web_copy_link"
+      },
+      "image": {
+        "src": "es-auditorio-2026-12-23.webp",
+        "alt": "Sistema de refuerzo sonoro GONSIN para grandes auditorios: cobertura acústica equilibrada en gradas y balcones",
         "focus": "upper"
       }
     },
     {
-      "category": "projects",
-      "id": "es-media-2026-12-17-sistema-de-conferencias-digital-gonsin-en-un-instituto",
-      "title": "Case Studies",
-      "label": "Project archive",
-      "image": {
-        "src": "es-instituto-energia-2026-12-17.webp",
-        "alt": "Sistema de conferencias digital GONSIN en un instituto de investigación energética: cobertura de la mesa central y los puestos perimetrales e integración con videoconferencia | ISE 2027",
-        "focus": "upper"
+      "id": "es-media-2026-12-22-gonsin-smart-link-coordinacion-inteligente-de-escenas-en",
+      "date": "2026-12-22",
+      "category": "newsletters",
+      "type": "Newsletter",
+      "title": "GONSIN Smart Link: coordinación inteligente de escenas en distintos sectores",
+      "links": {
+        "drive": "https://drive.google.com/file/d/1wJlMQicdUYE0T0hk7_R-naMLP8BiBZud/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/GONSINConferenceES/posts/pfbid0XvbmnhBnARQYpR1EvFe4FdAzUG5sFV5pvYGgVeM8Ls3DWNggFGQcERYu7TXMVZ8l",
+        "youtube": "https://youtube.com/post/UgkxMmg7hJlfteEf4ohAJCWDVQcM6ma8zup8?si=Yr_1ROo6aFfXH8Cl",
+        "x": "https://x.com/gonsin219588/status/2135284070951375279?a=fm2ZT2IMB8Mk3ZGp_qU&s=20",
+        "pinterest": "https://pin.it/4UcpyUiR5",
+        "instagram": "https://www.instagram.com/p/DhPkkhHEi_F/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
       },
-      "caption": "Conferencias digitales en un instituto de investigación energética"
-    }
-  ],
-  "items": [
+      "image": {
+        "src": "es-smart-link-escenas-2026-12-22.webp",
+        "alt": "GONSIN Smart Link: coordinación inteligente de escenas en distintos sectores",
+        "focus": "upper"
+      }
+    },
+    {
+      "id": "es-media-2026-12-21-gonsin-en-ise-2027-barcelona-ecosistema-integral-de",
+      "date": "2026-12-21",
+      "category": "videos",
+      "type": "Video",
+      "title": "GONSIN en ISE 2027 Barcelona | Ecosistema integral de conferencias con IA",
+      "links": {
+        "drive": "https://drive.google.com/file/d/172dYSNWYqUTj_g8sXnhE_Y_oMf21U_dC/view?usp=drive_link",
+        "facebook": "https://www.facebook.com/share/r/1K2fYPWV9w/",
+        "youtube": "https://youtube.com/shorts/SmaGgf_vT9w",
+        "x": "https://x.com/gonsin219588/status/2134924838745837965?a=Zw7DJazQ_mRPxzdPKcg&s=20",
+        "pinterest": "https://pin.it/3BNt2GxSc",
+        "instagram": "https://www.instagram.com/reel/DhNBi0APVEU/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        "tiktok": "https://www.tiktok.com/@gonsinconference_es/video/7721667198401400095?is_from_webapp=1&sender_device=pc"
+      },
+      "youtubeThumbnail": "SmaGgf_vT9w"
+    },
     {
       "id": "es-media-2026-12-18-interpretacion-simultanea-por-infrarrojos-digitales-de",
       "date": "2026-12-18",

@@ -257,6 +257,14 @@ html[data-library-section="ip"] .library-heading { display: flex; align-items: c
 .highlight-type { margin-bottom: 4px; color: var(--accent-dark); font-size: 11px; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; }
 .highlight h3 { font: 700 clamp(25px, 2.35vw, 34px)/1.03 var(--heading); }
 .highlight-caption { margin-top: 6px; font-size: 13px; color: var(--muted); }
+.ise-highlight { position: relative; isolation: isolate; }
+.ise-registration { color: var(--accent-dark); font-weight: 700; }
+.ise-highlight .ise-registration { text-decoration: underline; text-underline-offset: 3px; }
+/* The poster and arrow open registration. The title keeps its own post link. */
+.ise-highlight .ise-registration::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.ise-highlight h3 a { position: relative; z-index: 2; }
+.ise-highlight h3 a:hover { color: var(--accent-dark); text-decoration: underline; text-underline-offset: .12em; }
+.ise-highlight .ise-registration:hover { color: var(--accent); text-decoration-thickness: 2px; }
 .highlight-arrow {
   display: grid; place-items: center; flex: none; width: 32px; height: 32px; border: 1px solid #ecd8db;
   border-radius: 50%; background: #fbf2f3; color: var(--accent-dark); font-weight: 700;
@@ -393,6 +401,8 @@ html[data-library-section="ip"] .search-row { grid-template-columns: minmax(150p
 .detail-keywords .keyword { min-height: 28px; font-size: 12px; }
 .detail-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 19px; }
 .detail-actions .platform-link { min-height: 40px; padding-inline: 9px; font-size: 13px; }
+.detail-actions .ise-registration { background: var(--accent-dark); border-color: var(--accent-dark); color: white; }
+.detail-actions .ise-registration:hover { background: var(--accent); }
 .detail-share { min-height: 40px; border-color: #e0bac0; background: #fff; color: var(--accent-dark); padding-inline: 10px; }
 .detail-feedback:empty { display: none; }
 .language-dialog { width: min(630px, calc(100% - 28px)); border-top: 4px solid var(--accent-dark); border-radius: 13px; }
@@ -547,6 +557,10 @@ html[data-library-section="ip"] .search-row { grid-template-columns: minmax(150p
   .highlight { grid-template-columns: 36% 1fr; }
   .highlight-content { padding-inline: 9px; }
   .highlight h3 { font-size: 23px; }
+}
+@media (max-width: 410px), (min-width: 721px) and (max-width: 780px) {
+  .ise-highlight .highlight-caption { font-size: 12px; }
+  .ise-highlight .highlight-content { gap: 4px; padding-inline: 6px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }

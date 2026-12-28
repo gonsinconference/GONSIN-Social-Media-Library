@@ -21,14 +21,14 @@
   <link rel="canonical" href="https://gonsinconference.github.io/GONSIN-Social-Media-Library/">
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="preload" href="assets/barlow.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=4f11302f5fa373891247a7">
+  <link rel="stylesheet" href="styles.css?v=12c6d7caf118d9d8907a7e">
   <script src="catalog.js?v=4f11302f5fa373891247a7" defer></script>
   <script src="catalog-es.js?v=4f11302f5fa373891247a7" defer></script>
   <script src="catalog-fr.js?v=4f11302f5fa373891247a7" defer></script>
   <script src="catalog-ip.js?v=4f11302f5fa373891247a7" defer></script>
-  <script src="i18n.js?v=d1f9a09e70ff7539da24fd" defer></script>
+  <script src="i18n.js?v=12c6d7caf118d9d8907a7e" defer></script>
   <script src="keywords.js?v=4f11302f5fa373891247a7" defer></script>
-  <script src="app.js?v=d1f9a09e70ff7539da24fd" defer></script>
+  <script src="app.js?v=12c6d7caf118d9d8907a7e" defer></script>
   <script src="excel-download.js?v=a7cdaed5ef83aa25346b6f" defer></script>
   <title>GONSIN Social Media Library</title>
 </head>
@@ -507,17 +507,19 @@
   </template>
 
   <template id="highlight-template">
-    <a class="highlight">
-      <div class="highlight-media"><img alt="" width="800" height="390" loading="lazy"></div>
-      <div class="highlight-content">
-        <div>
-          <p class="highlight-type"></p>
-          <h3></h3>
-          <p class="highlight-caption" hidden></p>
-        </div>
-        <span class="highlight-arrow" aria-hidden="true">↗</span>
+    <div class="highlight-media"><img alt="" width="800" height="390" loading="lazy"></div>
+    <div class="highlight-content">
+      <div>
+        <p class="highlight-type"></p>
+        <h3></h3>
+        <p class="highlight-caption" hidden></p>
       </div>
-    </a>
+      <span class="highlight-arrow" aria-hidden="true">↗</span>
+    </div>
+  </template>
+
+  <template id="ise-registration-template">
+    <a class="ise-registration" href="https://is.gd/GONSIN_ISE2027" target="_blank" rel="noopener noreferrer">Register for free now!</a>
   </template>
 </body>
 </html>

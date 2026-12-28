@@ -8,6 +8,7 @@ const isLocalFile = window.location.protocol === "file:";
 const appRelease = new URL(document.currentScript?.src || document.baseURI).searchParams.get("v");
 const assetPath = name => window.gonsinAssets?.[name] || "assets/" + name + (appRelease ? "?v=" + appRelease : "");
 const itemsById = new Map(catalog.items.map(item => [item.id, item]));
+const iseHighlight = isIpHub ? null : catalog.featured?.find(feature => feature.title === "GONSIN at ISE 2027");
 const categories = new Set(["all", ...catalog.items.map(item => item.category)]);
 const platforms = Object.fromEntries(Object.entries(view.platformNames).filter(([key]) =>
   isMainLibrary ? !["x", "pinterest", "instagram", "tiktok"].includes(key) : catalog.items.some(item => item.links[key])));
@@ -119,6 +120,12 @@ function renderArchive() {
   archive.hidden = false;
 }
 
+function iseRegistrationLink() {
+  const link = document.querySelector("#ise-registration-template").content.firstElementChild.cloneNode(true);
+  link.textContent = t("iseRegister");
+  return link;
+}
+
 function renderHighlights() {
   const template = document.querySelector("#highlight-template");
   const grid = document.querySelector(isIpHub ? "#ip-feature" : "#highlights-grid");
@@ -128,13 +135,18 @@ function renderHighlights() {
     const cover = feature.image || item?.image;
     const source = cover ? assetPath(cover.src) : item && mediaImage(item);
     if (!item && !feature.category) continue;
-    const tile = template.content.firstElementChild.cloneNode(true);
+    const isIse = feature === iseHighlight;
+    const tile = document.createElement(isIse ? "article" : "a");
+    tile.className = isIse ? "highlight ise-highlight" : "highlight";
+    tile.append(template.content.cloneNode(true));
+    const heading = tile.querySelector("h3");
+    const link = isIse ? document.createElement("a") : tile;
     if (feature.category) {
       tile.href = view.url({ hash: "library", params: { category: feature.category } });
       tile.dataset.highlightCategory = feature.category;
     } else {
-      tile.href = "#" + item.id;
-      tile.dataset.resource = item.id;
+      link.href = "#" + item.id;
+      link.dataset.resource = item.id;
     }
     if (source) {
       const image = tile.querySelector("img");
@@ -146,10 +158,17 @@ function renderHighlights() {
     } else {
       tile.querySelector(".highlight-media").hidden = true;
     }
-    const titleKey = { "GONSIN at ISE 2027": "ise", Newsletter: "newsletter", "Case Studies": "caseStudies" }[feature.title];
-    const heading = tile.querySelector("h3");
-    heading.textContent = titleKey ? t(titleKey) : feature.title;
-    if (!titleKey && item) heading.lang = view.contentLanguage;
+    if (isIse) {
+      link.textContent = t("ise");
+      heading.append(link);
+      const caption = tile.querySelector(".highlight-caption");
+      caption.append(iseRegistrationLink());
+      caption.hidden = false;
+    } else {
+      const titleKey = { Newsletter: "newsletter", "Case Studies": "caseStudies" }[feature.title];
+      heading.textContent = titleKey ? t(titleKey) : feature.title;
+      if (!titleKey && item) heading.lang = view.contentLanguage;
+    }
     const label = tile.querySelector(".highlight-type");
     const labelKey = { "Exhibition preview": "exhibitionPreview", "Conference solution": "conferenceSolution",
       "Project archive": "projectArchive", "Featured post": "ipFeatured" }[feature.label];
@@ -327,7 +346,13 @@ function showResource(item, trigger = null) {
   description.hidden = !item.description;
 
   renderKeywords(document.querySelector("#detail-keywords"), item);
-  document.querySelector("#detail-links").replaceChildren(platformLinks(item));
+  const links = document.querySelector("#detail-links");
+  links.replaceChildren(platformLinks(item));
+  if (item.id === iseHighlight?.id) {
+    const registration = iseRegistrationLink();
+    registration.classList.add("platform-link");
+    links.prepend(registration);
+  }
   detailShare.dataset.copy = item.id;
   detailFeedback.textContent = "";
   if (!resourceDialog.open) resourceDialog.showModal();
